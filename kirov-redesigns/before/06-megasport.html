@@ -18,7 +18,15 @@
     .bar { display: flex; max-width: 640px; margin: 0 auto 12px; }
     .bar span { flex: 1; text-align: center; padding: 14px; color: #fff; font-weight: bold; }
     .bar .m { background: #06c; } .bar .c { background: #c00; } .bar .l { background: #444; }
-    .slide { max-width: 640px; margin: 0 auto; height: 220px; background: linear-gradient(135deg, #6a2c91, #9b59b6); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: bold; text-align: center; padding: 20px; box-sizing: border-box; }
+    .slide {
+      max-width: 640px; margin: 0 auto; height: 220px;
+      background:
+        linear-gradient(135deg, rgba(106,44,145,0.75), rgba(155,89,182,0.7)),
+        url("../../assets/heroes/megasport-hero.jpg") center/cover;
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-size: 28px; font-weight: bold; text-align: center; padding: 20px; box-sizing: border-box;
+      text-shadow: 0 1px 4px rgba(0,0,0,.45);
+    }
     .brands { max-width: 640px; margin: 12px auto; background: #fff; padding: 12px; font-size: 12px; color: #888; overflow: hidden; white-space: nowrap; }
     .note { max-width: 640px; margin: 16px auto; font-size: 12px; color: #666; padding: 0 12px; }
   </style>
