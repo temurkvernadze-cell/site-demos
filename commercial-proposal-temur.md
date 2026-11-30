@@ -53,20 +53,18 @@ WhatsApp / Телефон: `[Ваш номер телефона]`
 
 ### Подсказки по подстановке ссылок (из этого проекта)
 
-| Плейсхолдер в письме | Файл в проекте |
+**Базовый адрес (GitHub Pages):** `https://temurkvernadze-cell.github.io/site-demos`
+
+| Плейсхолдер в письме | Готовая ссылка |
 |---|---|
-| Демо 1 — Строгий корпоративный | `templates/template-1/index.html` (Swiss Minimal · калькулятор аудита) |
-| Демо 2 — Современный технологичный | `templates/template-2/index.html` (Bento Tech · dark / glass) |
-| Демо 3 — Сервис и доверие | `templates/template-3/index.html` (Trust & Care · запись в 2 шага) |
-| Демо 4 — Индустриальный / каталог | `templates/template-4/index.html` (Industrial · фильтр техники) |
-| Демо 5 — Продуктовый конверсионный | `templates/template-5/index.html` (Product Convert · FAQ + заявка) |
-| Сравнение До/После | `compare/index.html` или `compare.html` |
-| Витрина редизайнов Кирова | `kirov-redesigns/index.html` |
-| Редизайн ритейла (пример) | `templates/mega-sport/index.html` |
-
-Перед рассылкой включите **GitHub Pages** (см. `README.md`) и замените плейсхолдеры на:
-
-`https://<username>.github.io/<repo>/templates/template-1/` и аналогично для остальных путей из таблицы выше.
+| Демо 1 — Строгий корпоративный | https://temurkvernadze-cell.github.io/site-demos/templates/template-1/ |
+| Демо 2 — Современный технологичный | https://temurkvernadze-cell.github.io/site-demos/templates/template-2/ |
+| Демо 3 — Сервис и доверие | https://temurkvernadze-cell.github.io/site-demos/templates/template-3/ |
+| Демо 4 — Индустриальный / каталог | https://temurkvernadze-cell.github.io/site-demos/templates/template-4/ |
+| Демо 5 — Продуктовый конверсионный | https://temurkvernadze-cell.github.io/site-demos/templates/template-5/ |
+| Сравнение До/После | https://temurkvernadze-cell.github.io/site-demos/compare/ |
+| Витрина редизайнов Кирова | https://temurkvernadze-cell.github.io/site-demos/kirov-redesigns/ |
+| Редизайн ритейла (пример) | https://temurkvernadze-cell.github.io/site-demos/templates/mega-sport/ |
 
 ---
 
