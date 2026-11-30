@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PulseDesk — B2B-платформа заявок и SLA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#635BFF', dark: '#4F46E5' },
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          backgroundImage: {
+            'grad': 'linear-gradient(135deg, #635BFF 0%, #22D3EE 100%)',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-xl border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="font-extrabold text-lg tracking-tight flex items-center gap-2">
+        <span class="w-7 h-7 rounded-lg bg-grad"></span> PulseDesk
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#segments" class="hover:text-slate-900">Для кого</a>
+        <a href="#process" class="hover:text-slate-900">Процесс</a>
+        <a href="#faq" class="hover:text-slate-900">FAQ</a>
+        <a href="#contact" class="hover:text-slate-900">Демо</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+74959001122" class="hidden sm:inline text-sm font-medium text-slate-600">+7 495 900-11-22</a>
+        <a href="#contact" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-brand text-white text-sm font-semibold hover:bg-brand-dark transition shadow-lg shadow-brand/25">Запросить демо</a>
+        <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-slate-200" aria-label="Меню"><i data-lucide="menu" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 px-4 py-4 space-y-3 text-sm font-medium">
+      <a href="#segments" class="block py-2">Для кого</a>
+      <a href="#process" class="block py-2">Процесс</a>
+      <a href="#faq" class="block py-2">FAQ</a>
+      <a href="#contact" class="inline-flex px-4 py-2 rounded-full bg-brand text-white font-semibold">Запросить демо</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(99,91,255,0.12),_transparent_50%),radial-gradient(ellipse_at_bottom_left,_rgba(34,211,238,0.1),_transparent_45%)]"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24 pb-16">
+        <p class="inline-flex items-center gap-2 text-sm font-semibold text-brand mb-5">
+          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-xs">B2B SaaS</span>
+          Заявки · SLA · отчётность
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.05] max-w-3xl mb-5">
+          Собираем заявки клиентов в один поток — и закрываем их по SLA
+        </h1>
+        <p class="text-lg text-slate-600 max-w-xl mb-8">
+          Для сервисных компаний и франшиз: единый inbox, эскалации и дашборд директора без Excel и чатов «куда пропала заявка».
+        </p>
+        <div class="flex flex-wrap gap-3 mb-14">
+          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-brand text-white font-semibold hover:bg-brand-dark transition shadow-lg shadow-brand/30">
+            Запросить демо <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#process" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-slate-200 font-semibold hover:border-slate-400 transition">Как это работает</a>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="rounded-2xl border border-slate-200 bg-white/80 p-4">
+            <p class="text-2xl font-extrabold tracking-tight">−41%</p>
+            <p class="text-xs text-slate-500 mt-1">время первой реакции</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white/80 p-4">
+            <p class="text-2xl font-extrabold tracking-tight">98.2%</p>
+            <p class="text-xs text-slate-500 mt-1">соблюдение SLA</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white/80 p-4">
+            <p class="text-2xl font-extrabold tracking-tight">14 дн.</p>
+            <p class="text-xs text-slate-500 mt-1">до запуска пилота</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white/80 p-4">
+            <p class="text-2xl font-extrabold tracking-tight">320+</p>
+            <p class="text-xs text-slate-500 mt-1">команд на платформе</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience tabs -->
+    <section id="segments" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">Под ваш масштаб — свой сценарий</h2>
+      <p class="text-slate-600 mb-8 max-w-lg">Один продукт, разные настройки ролей и отчётов.</p>
+      <div class="flex flex-wrap gap-2 mb-6" role="tablist">
+        <button type="button" data-tab="smb" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-900 text-white">Для малого бизнеса</button>
+        <button type="button" data-tab="corp" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">Для корпораций</button>
+        <button type="button" data-tab="fran" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">Для франшиз</button>
+      </div>
+      <div id="tab-smb" class="tab-panel rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="text-xl font-bold mb-3">Малый бизнес</h3>
+          <p class="text-slate-600 mb-4">Запуск за день: WhatsApp + форма на сайте стекаются в один inbox. Без IT-отдела.</p>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> 3 роли: оператор, мастер, владелец</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> SMS клиенту при смене статуса</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> От 4 900 ₽/мес</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80" alt="Команда малого бизнеса" class="rounded-2xl h-56 w-full object-cover" />
+      </div>
+      <div id="tab-corp" class="tab-panel hidden rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="text-xl font-bold mb-3">Корпорации</h3>
+          <p class="text-slate-600 mb-4">SSO, аудит-лог, кастомные SLA по регионам и выгрузка в BI.</p>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> SAML / OIDC</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> API и webhooks</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> Выделенный CSM</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="Офис" class="rounded-2xl h-56 w-full object-cover" />
+      </div>
+      <div id="tab-fran" class="tab-panel hidden rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="text-xl font-bold mb-3">Франшизы</h3>
+          <p class="text-slate-600 mb-4">Единый стандарт сервиса по точкам: рейтинг партнёров и контроль SLA в реальном времени.</p>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> Мультибренд / мультигород</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> Сравнение точек на одном экране</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5"></i> Шаблоны регламентов</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="Сеть точек" class="rounded-2xl h-56 w-full object-cover" />
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="process" class="bg-slate-950 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-10">От пилота до SLA за 4 шага</h2>
+        <ol class="relative space-y-0">
+          <li class="grid md:grid-cols-12 gap-4 md:gap-8 pb-10 border-l-2 border-white/10 md:border-l-0 ml-3 md:ml-0">
+            <div class="md:col-span-2 font-mono text-brand text-sm pl-6 md:pl-0">01</div>
+            <div class="md:col-span-4 pl-6 md:pl-0"><h3 class="text-xl font-bold mb-1">Подключение каналов</h3><p class="text-slate-400 text-sm">Сайт, мессенджеры, телефония — в один inbox за день.</p></div>
+            <div class="md:col-span-6 pl-6 md:pl-0 text-slate-500 text-sm">Импорт базы клиентов и шаблоны ответов из вашей практики.</div>
+          </li>
+          <li class="grid md:grid-cols-12 gap-4 md:gap-8 pb-10 border-l-2 border-white/10 md:border-l-0 ml-3 md:ml-0">
+            <div class="md:col-span-2 font-mono text-brand text-sm pl-6 md:pl-0">02</div>
+            <div class="md:col-span-4 pl-6 md:pl-0"><h3 class="text-xl font-bold mb-1">Правила SLA</h3><p class="text-slate-400 text-sm">Время реакции и эскалации по типам заявок.</p></div>
+            <div class="md:col-span-6 pl-6 md:pl-0 text-slate-500 text-sm">Уведомления руководителю, если слот «горит».</div>
+          </li>
+          <li class="grid md:grid-cols-12 gap-4 md:gap-8 pb-10 border-l-2 border-white/10 md:border-l-0 ml-3 md:ml-0">
+            <div class="md:col-span-2 font-mono text-brand text-sm pl-6 md:pl-0">03</div>
+            <div class="md:col-span-4 pl-6 md:pl-0"><h3 class="text-xl font-bold mb-1">Пилот 14 дней</h3><p class="text-slate-400 text-sm">Одна команда или один город — измеримый результат.</p></div>
+            <div class="md:col-span-6 pl-6 md:pl-0 text-slate-500 text-sm">Сравниваем «до/после» по скорости и повторным обращениям.</div>
+          </li>
+          <li class="grid md:grid-cols-12 gap-4 md:gap-8 ml-3 md:ml-0">
+            <div class="md:col-span-2 font-mono text-brand text-sm pl-6 md:pl-0">04</div>
+            <div class="md:col-span-4 pl-6 md:pl-0"><h3 class="text-xl font-bold mb-1">Масштаб</h3><p class="text-slate-400 text-sm">Роли, API, отчёты для совета директоров.</p></div>
+            <div class="md:col-span-6 pl-6 md:pl-0 text-slate-500 text-sm">Закрепляем CSM и квартальные ревью метрик.</div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8 text-center">Частые вопросы</h2>
+      <div class="space-y-3" id="faqList">
+        <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold">
+            Сколько занимает внедрение?
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition"></i>
+          </button>
+          <div class="faq-panel hidden px-5 pb-4 text-sm text-slate-600">Пилот — до 14 дней. Полный запуск с интеграциями обычно 3–5 недель в зависимости от числа каналов.</div>
+        </div>
+        <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold">
+            Нужен ли свой разработчик?
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition"></i>
+          </button>
+          <div class="faq-panel hidden px-5 pb-4 text-sm text-slate-600">Для базового сценария — нет. API подключает ваша IT-команда или наш партнёр по запросу.</div>
+        </div>
+        <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold">
+            Где хранятся данные?
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition"></i>
+          </button>
+          <div class="faq-panel hidden px-5 pb-4 text-sm text-slate-600">ЦОД в РФ, резервное копирование ежедневно, доступ по ролям и журнал действий.</div>
+        </div>
+        <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold">
+            Можно ли отменить подписку?
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition"></i>
+          </button>
+          <div class="faq-panel hidden px-5 pb-4 text-sm text-slate-600">Да, помесячно. Экспорт заявок и клиентов — в один клик перед отключением.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
+      <div class="rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 to-white p-6 sm:p-10 grid lg:grid-cols-2 gap-10 shadow-xl shadow-slate-200/50">
+        <div>
+          <h2 class="text-3xl font-extrabold tracking-tight mb-3">Запросите демо на ваших заявках</h2>
+          <p class="text-slate-600 mb-6">Покажем inbox и SLA на примере вашего процесса — 30 минут, без презентации «ради слайдов».</p>
+          <p class="text-sm text-slate-500">Или сразу: <a href="tel:+74959001122" class="text-brand font-semibold">+7 495 900-11-22</a></p>
+        </div>
+        <form id="leadForm" class="space-y-4" novalidate>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="name">Имя *</label>
+            <input id="name" required class="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand" placeholder="Марина" />
+            <p class="error hidden text-xs text-red-600 mt-1">Укажите имя</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="company">Компания *</label>
+            <input id="company" required class="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand" placeholder="ООО «Сервис»" />
+            <p class="error hidden text-xs text-red-600 mt-1">Укажите компанию</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="phone">Телефон *</label>
+            <input id="phone" type="tel" required class="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand" placeholder="+7 ___ ___-__-__" />
+            <p class="error hidden text-xs text-red-600 mt-1">Введите корректный телефон</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="email">Email</label>
+            <input id="email" type="email" class="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand" placeholder="marina@company.ru" />
+            <p class="error hidden text-xs text-red-600 mt-1">Проверьте email</p>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-full bg-brand text-white font-semibold hover:bg-brand-dark transition shadow-lg shadow-brand/25">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8 text-sm text-slate-500">
+      <div>
+        <p class="text-slate-900 font-extrabold text-lg mb-2">PulseDesk</p>
+        <p>Платформа заявок и SLA для сервиса</p>
+      </div>
+      <div>
+        <p class="text-slate-900 font-semibold mb-2">Контакты</p>
+        <p>+7 495 900-11-22</p>
+        <p>hello@pulsedesk.example</p>
+      </div>
+      <div>
+        <p class="text-slate-900 font-semibold mb-2">Реквизиты</p>
+        <p>ООО «ПульсДеск»</p>
+        <p>ИНН 7701111222 · ОГРН 1197746111222</p>
+        <p class="mt-3 text-xs"><a href="../../index.html" class="text-brand underline">← ко всем шаблонам</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-md w-full p-8 shadow-2xl">
+      <div class="w-12 h-12 rounded-2xl bg-brand/10 text-brand flex items-center justify-center mb-4"><i data-lucide="check" class="w-6 h-6"></i></div>
+      <h3 class="text-2xl font-extrabold mb-2">Заявка отправлена</h3>
+      <p class="text-slate-600 mb-6">Менеджер напишет в течение рабочего дня и предложит слот демо.</p>
+      <button id="closeModal" class="w-full py-3 rounded-full bg-slate-900 text-white font-semibold">Закрыть</button>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById('menuBtn').onclick = () => document.getElementById('mobileMenu').classList.toggle('hidden');
+    document.querySelectorAll('#mobileMenu a').forEach(a => a.onclick = () => document.getElementById('mobileMenu').classList.add('hidden'));
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.className = 'tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200';
+        });
+        btn.className = 'tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-900 text-white';
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById('tab-' + btn.dataset.tab).classList.remove('hidden');
+        lucide.createIcons();
+      };
+    });
+
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.onclick = () => {
+        const item = btn.parentElement;
+        const panel = item.querySelector('.faq-panel');
+        const icon = btn.querySelector('[data-lucide], .lucide');
+        const open = !panel.classList.contains('hidden');
+        document.querySelectorAll('.faq-panel').forEach(p => p.classList.add('hidden'));
+        document.querySelectorAll('.faq-btn i, .faq-btn svg').forEach(i => i.style.transform = '');
+        if (!open) {
+          panel.classList.remove('hidden');
+          if (icon) icon.style.transform = 'rotate(180deg)';
+        }
+      };
+    });
+
+    const form = document.getElementById('leadForm');
+    const modal = document.getElementById('modal');
+    document.getElementById('closeModal').onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let ok = true;
+      const showErr = (el, cond) => {
+        const err = el.parentElement.querySelector('.error');
+        if (cond) { err.classList.remove('hidden'); ok = false; }
+        else { err.classList.add('hidden'); }
+      };
+      showErr(form.name, !form.name.value.trim());
+      showErr(form.company, !form.company.value.trim());
+      showErr(form.phone, !/^\+?[\d\s()-]{10,}$/.test(form.phone.value.trim()));
+      showErr(form.email, form.email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim()));
+      if (!ok) return;
+      form.reset();
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

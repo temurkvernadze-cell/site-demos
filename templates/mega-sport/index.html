@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>МегаСпорт — концепт редизайна · Киров</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mega: { red: '#E10600', blue: '#0B1F3A', ice: '#F2F5F8' },
+          },
+          fontFamily: {
+            sans: ['"Manrope"', 'system-ui', 'sans-serif'],
+            display: ['"Bebas Neue"', 'Impact', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+</head>
+<body class="bg-mega-ice text-mega-blue font-sans antialiased">
+  <div class="bg-mega-blue text-white text-center text-xs sm:text-sm py-2 px-4">
+    Концепт редизайна для портфолио · не официальный сайт ·
+    <a href="https://mega-sport.pro/" target="_blank" rel="noopener" class="underline text-white/80 hover:text-white">оригинал mega-sport.pro</a>
+    · <a href="../../index.html" class="underline text-white/80 hover:text-white">к шаблонам</a>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-mega-blue/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2">
+        <span class="font-display text-3xl tracking-wide leading-none"><span class="text-mega-red">МЕГА</span>спорт</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-mega-blue/70">
+        <a href="#cats" class="hover:text-mega-blue">Каталог</a>
+        <a href="#promo" class="hover:text-mega-blue">Акции</a>
+        <a href="#stores" class="hover:text-mega-blue">Магазины</a>
+        <a href="#bonus" class="hover:text-mega-blue">Бонусы</a>
+        <a href="#contact" class="hover:text-mega-blue">Контакты</a>
+      </nav>
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="tel:+78332248383" class="hidden sm:inline text-sm font-bold">8 (8332) 24-83-83</a>
+        <a href="#contact" class="hidden sm:inline-flex px-4 py-2 bg-mega-red text-white text-sm font-bold hover:bg-red-700 transition">В магазин</a>
+        <button id="menuBtn" class="md:hidden p-2 border border-mega-blue/15" aria-label="Меню"><i data-lucide="menu" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-mega-blue/10 px-4 py-4 space-y-3 text-sm font-semibold bg-white">
+      <a href="#cats" class="block py-2">Каталог</a>
+      <a href="#promo" class="block py-2">Акции</a>
+      <a href="#stores" class="block py-2">Магазины</a>
+      <a href="#bonus" class="block py-2">Бонусы</a>
+      <a href="tel:+78332248383" class="block py-2">8 (8332) 24-83-83</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: one composition, brand first -->
+    <section class="relative min-h-[calc(100vh-7rem)] flex flex-col">
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1800&q=80" alt="Тренировка" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-r from-mega-blue via-mega-blue/80 to-mega-blue/20"></div>
+      </div>
+      <div class="relative z-10 flex-1 flex flex-col justify-center max-w-6xl mx-auto w-full px-4 sm:px-6 py-16">
+        <p class="text-white/70 text-sm font-semibold tracking-widest uppercase mb-3 opacity-0 animate-[fadeUp_0.7s_ease_0.1s_forwards]">Сеть спортивных магазинов · Киров</p>
+        <h1 class="font-display text-white text-6xl sm:text-7xl lg:text-8xl leading-[0.9] tracking-wide max-w-xl mb-5 opacity-0 animate-[fadeUp_0.7s_ease_0.2s_forwards]">
+          МЕГАспорт
+        </h1>
+        <p class="text-white/80 text-lg max-w-md mb-8 opacity-0 animate-[fadeUp_0.7s_ease_0.35s_forwards]">
+          Экипировка, обувь и инвентарь для зала, улицы и секции — с примеркой в магазинах Кирова и доставкой.
+        </p>
+        <div class="flex flex-wrap gap-3 opacity-0 animate-[fadeUp_0.7s_ease_0.5s_forwards]">
+          <a href="#cats" class="inline-flex items-center gap-2 px-6 py-3 bg-mega-red text-white font-bold hover:bg-red-700 transition">Смотреть каталог</a>
+          <a href="#stores" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-white text-white font-bold hover:bg-white hover:text-mega-blue transition">Адреса магазинов</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white border-b border-mega-blue/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left">
+        <div><p class="font-display text-4xl text-mega-red">15+</p><p class="text-sm text-mega-blue/60">лет в Кирове</p></div>
+        <div><p class="font-display text-4xl text-mega-red">6</p><p class="text-sm text-mega-blue/60">магазинов в сети</p></div>
+        <div><p class="font-display text-4xl text-mega-red">300+</p><p class="text-sm text-mega-blue/60">брендов в зале</p></div>
+        <div><p class="font-display text-4xl text-mega-red">−30%</p><p class="text-sm text-mega-blue/60">при оплате онлайн*</p></div>
+      </div>
+    </section>
+
+    <section id="cats" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <h2 class="font-display text-5xl tracking-wide mb-2">Каталог без хаоса</h2>
+      <p class="text-mega-blue/60 mb-10 max-w-lg">Четыре направления вместо бесконечного слайдера баннеров.</p>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <a href="#contact" class="group relative min-h-[240px] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Обувь" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-mega-blue/50 group-hover:bg-mega-blue/40 transition"></div>
+          <span class="absolute bottom-5 left-5 font-display text-white text-4xl tracking-wide">Обувь</span>
+        </a>
+        <a href="#contact" class="group relative min-h-[240px] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=80" alt="Одежда" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-mega-blue/50 group-hover:bg-mega-blue/40 transition"></div>
+          <span class="absolute bottom-5 left-5 font-display text-white text-4xl tracking-wide">Одежда</span>
+        </a>
+        <a href="#contact" class="group relative min-h-[240px] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba6851?auto=format&fit=crop&w=900&q=80" alt="Инвентарь" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-mega-blue/50 group-hover:bg-mega-blue/40 transition"></div>
+          <span class="absolute bottom-5 left-5 font-display text-white text-4xl tracking-wide">Инвентарь</span>
+        </a>
+        <a href="#contact" class="group relative min-h-[240px] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Для детей" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-mega-blue/50 group-hover:bg-mega-blue/40 transition"></div>
+          <span class="absolute bottom-5 left-5 font-display text-white text-4xl tracking-wide">Детям</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="promo" class="bg-mega-blue text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-mega-red font-bold text-sm tracking-widest uppercase mb-3">Акция</p>
+          <h2 class="font-display text-5xl sm:text-6xl tracking-wide mb-4">−30% при оплате онлайн</h2>
+          <p class="text-white/70 mb-6 max-w-md">Оформите заказ на сайте — заберите в магазине или доставьте курьером. Условия акции на кассе и в корзине без мелкого шрифта «на баннере».</p>
+          <a href="#contact" class="inline-flex px-6 py-3 bg-mega-red font-bold hover:bg-red-700 transition">Выбрать товары</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=1000&q=80" alt="Кроссовки" class="w-full h-72 object-cover" />
+      </div>
+    </section>
+
+    <section id="stores" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <h2 class="font-display text-5xl tracking-wide mb-3">Магазины в Кирове</h2>
+      <p class="text-mega-blue/60 mb-8">Приезжайте мерить — или закажите с самовывозом.</p>
+      <div class="grid md:grid-cols-3 gap-4">
+        <article class="bg-white border border-mega-blue/10 p-5">
+          <p class="font-bold mb-1">ТЦ Максимум</p>
+          <p class="text-sm text-mega-blue/60 mb-3">ул. Пролетарская, 15</p>
+          <p class="text-sm font-semibold">Ежедневно 10:00–22:00</p>
+        </article>
+        <article class="bg-white border border-mega-blue/10 p-5">
+          <p class="font-bold mb-1">ТЦ Атлант</p>
+          <p class="text-sm text-mega-blue/60 mb-3">ул. Воровского, 112</p>
+          <p class="text-sm font-semibold">Ежедневно 10:00–21:00</p>
+        </article>
+        <article class="bg-white border border-mega-blue/10 p-5">
+          <p class="font-bold mb-1">Центр</p>
+          <p class="text-sm text-mega-blue/60 mb-3">ул. Московская / центр города</p>
+          <p class="text-sm font-semibold">Уточняйте на карте магазинов</p>
+        </article>
+      </div>
+      <p class="text-xs text-mega-blue/45 mt-4">Адреса — ориентир для концепта; актуальный список на mega-sport.pro</p>
+    </section>
+
+    <section id="bonus" class="border-y border-mega-blue/10 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="font-display text-5xl tracking-wide mb-4">Бонусная система</h2>
+          <p class="text-mega-blue/65 mb-6">Копите баллы с покупок и списывайте на следующую экипировку — без отдельного «баннера на весь экран».</p>
+          <ul class="space-y-3 text-sm">
+            <li class="flex gap-2"><i data-lucide="check" class="w-5 h-5 text-mega-red"></i> Баллы за каждую покупку в сети</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-5 h-5 text-mega-red"></i> История в личном кабинете</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-5 h-5 text-mega-red"></i> Работает онлайн и в зале</li>
+          </ul>
+        </div>
+        <div class="bg-mega-blue text-white p-8">
+          <p class="font-display text-6xl text-mega-red mb-2">1₽ = 1</p>
+          <p class="text-white/70">балл на бонусный счёт при участии в программе</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <div class="grid lg:grid-cols-2 gap-10">
+        <div>
+          <h2 class="font-display text-5xl tracking-wide mb-4">Нужна помощь с размером?</h2>
+          <p class="text-mega-blue/65 mb-6">Оставьте телефон — консультант подскажет наличие в магазинах Кирова.</p>
+          <p class="font-bold text-xl mb-1"><a href="tel:+78332248383">8 (8332) 24-83-83</a></p>
+          <p class="text-sm text-mega-blue/50">Ежедневно в часы работы магазинов</p>
+        </div>
+        <form id="leadForm" class="bg-white border border-mega-blue/10 p-6 space-y-4" novalidate>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5" for="name">Имя *</label>
+            <input id="name" required class="w-full border border-mega-blue/15 px-3 py-2.5 text-sm focus:outline-none focus:border-mega-red" placeholder="Иван" />
+            <p class="error hidden text-xs text-red-600 mt-1">Укажите имя</p>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5" for="phone">Телефон *</label>
+            <input id="phone" type="tel" required class="w-full border border-mega-blue/15 px-3 py-2.5 text-sm focus:outline-none focus:border-mega-red" placeholder="+7 ___ ___-__-__" />
+            <p class="error hidden text-xs text-red-600 mt-1">Введите корректный телефон</p>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-1.5" for="email">Email</label>
+            <input id="email" type="email" class="w-full border border-mega-blue/15 px-3 py-2.5 text-sm focus:outline-none focus:border-mega-red" placeholder="ivan@mail.ru" />
+            <p class="error hidden text-xs text-red-600 mt-1">Проверьте email</p>
+          </div>
+          <button type="submit" class="w-full py-3 bg-mega-red text-white font-bold hover:bg-red-700 transition">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-mega-blue text-white/70 text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div>
+        <p class="font-display text-3xl text-white tracking-wide mb-2"><span class="text-mega-red">МЕГА</span>спорт</p>
+        <p>Сеть магазинов спортивных товаров · Киров</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold mb-2">Контакты</p>
+        <p>8 (8332) 24-83-83</p>
+        <p><a href="https://mega-sport.pro/" class="underline hover:text-white">mega-sport.pro</a></p>
+      </div>
+      <div>
+        <p class="text-white font-semibold mb-2">Реквизиты</p>
+        <p>Концепт редизайна · данные организации — на официальном сайте</p>
+        <p class="mt-3 text-xs"><a href="../../index.html" class="underline hover:text-white">← ко всем шаблонам</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-mega-blue/50 backdrop-blur-sm">
+    <div class="bg-white max-w-md w-full p-8">
+      <div class="w-12 h-12 bg-mega-red/10 text-mega-red flex items-center justify-center mb-4"><i data-lucide="check" class="w-6 h-6"></i></div>
+      <h3 class="font-display text-3xl tracking-wide mb-2">Заявка принята</h3>
+      <p class="text-mega-blue/65 mb-6">Перезвоним и подскажем наличие размеров в магазинах.</p>
+      <button id="closeModal" class="w-full py-3 bg-mega-blue text-white font-bold">Закрыть</button>
+    </div>
+  </div>
+
+  <style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <script>
+    lucide.createIcons();
+    document.getElementById('menuBtn').onclick = () => document.getElementById('mobileMenu').classList.toggle('hidden');
+    document.querySelectorAll('#mobileMenu a').forEach(a => a.onclick = () => document.getElementById('mobileMenu').classList.add('hidden'));
+
+    const form = document.getElementById('leadForm');
+    const modal = document.getElementById('modal');
+    document.getElementById('closeModal').onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let ok = true;
+      const showErr = (el, cond) => {
+        const err = el.parentElement.querySelector('.error');
+        if (cond) { err.classList.remove('hidden'); ok = false; }
+        else { err.classList.add('hidden'); }
+      };
+      showErr(form.name, !form.name.value.trim());
+      showErr(form.phone, !/^\+?[\d\s()-]{10,}$/.test(form.phone.value.trim()));
+      showErr(form.email, form.email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim()));
+      if (!ok) return;
+      form.reset();
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

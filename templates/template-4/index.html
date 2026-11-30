@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>СТРОЙМАШФЛОТ — спецтехника в аренду и продажу</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            signal: { DEFAULT: '#F5B700', dark: '#D9A000' },
+          },
+          fontFamily: {
+            sans: ['"Archivo"', 'system-ui', 'sans-serif'],
+            mono: ['"Space Mono"', 'monospace'],
+            display: ['"Archivo Black"', 'Archivo', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+</head>
+<body class="bg-white text-black font-sans antialiased">
+  <header class="sticky top-0 z-40 bg-black text-white border-b-4 border-signal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="font-display uppercase tracking-tight text-lg sm:text-xl">СтройМаш<span class="text-signal">Флот</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider text-white/70">
+        <a href="#fleet" class="hover:text-signal">Техника</a>
+        <a href="#geo" class="hover:text-signal">География</a>
+        <a href="#cases" class="hover:text-signal">Объекты</a>
+        <a href="#contact" class="hover:text-signal">Прайс</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+78005550101" class="hidden sm:inline font-mono text-sm text-signal">8 800 555-01-01</a>
+        <a href="#contact" class="hidden sm:inline-flex px-4 py-2 bg-signal text-black text-xs font-bold uppercase tracking-wider hover:bg-signal-dark">Опт. прайс</a>
+        <button id="menuBtn" class="md:hidden p-2 border border-white/30" aria-label="Меню"><i data-lucide="menu" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-black border-t border-white/10 px-4 py-4 space-y-3 text-xs font-bold uppercase tracking-wider">
+      <a href="#fleet" class="block py-2">Техника</a>
+      <a href="#geo" class="block py-2">География</a>
+      <a href="#cases" class="block py-2">Объекты</a>
+      <a href="#contact" class="block py-2 text-signal">Опт. прайс</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-black text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-14 sm:pt-20 pb-16">
+        <p class="font-mono text-signal text-xs uppercase tracking-[0.2em] mb-4">Аренда · Продажа · Сервис</p>
+        <h1 class="font-display uppercase text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight max-w-4xl mb-6">
+          Спецтехника для строек, которым нельзя стоять
+        </h1>
+        <p class="text-white/60 text-lg max-w-xl mb-8">
+          Экскаваторы, краны и самосвалы с экипажем: выезд за 4 часа по ЦФО, договор и активы в день подачи.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-14">
+          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 bg-signal text-black font-bold uppercase text-sm tracking-wide hover:bg-signal-dark">
+            Запросить прайс <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#fleet" class="inline-flex items-center gap-2 px-5 py-3 border-2 border-white font-bold uppercase text-sm tracking-wide hover:bg-white hover:text-black transition">Каталог техники</a>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-0 border-2 border-white">
+          <div class="p-5 border-b md:border-b-0 md:border-r-2 border-white">
+            <p class="font-mono text-3xl text-signal">240+</p>
+            <p class="text-xs uppercase tracking-wider text-white/50 mt-1">единиц в парке</p>
+          </div>
+          <div class="p-5 border-b md:border-b-0 md:border-r-2 border-white">
+            <p class="font-mono text-3xl text-signal">14</p>
+            <p class="text-xs uppercase tracking-wider text-white/50 mt-1">регионов ЦФО</p>
+          </div>
+          <div class="p-5 border-b sm:border-b-0 md:border-r-2 border-white">
+            <p class="font-mono text-3xl text-signal">4ч</p>
+            <p class="text-xs uppercase tracking-wider text-white/50 mt-1">подача в Москве</p>
+          </div>
+          <div class="p-5">
+            <p class="font-mono text-3xl text-signal">24/7</p>
+            <p class="text-xs uppercase tracking-wider text-white/50 mt-1">диспетчерская</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fleet with filters -->
+    <section id="fleet" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">01 / Каталог</p>
+          <h2 class="font-display uppercase text-3xl sm:text-4xl tracking-tight">Техника под задачу</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="filters">
+          <button type="button" data-filter="all" class="filter-btn px-3 py-1.5 border-2 border-black bg-black text-white text-xs font-bold uppercase">Все</button>
+          <button type="button" data-filter="excavator" class="filter-btn px-3 py-1.5 border-2 border-black text-xs font-bold uppercase hover:bg-signal">Экскаваторы</button>
+          <button type="button" data-filter="crane" class="filter-btn px-3 py-1.5 border-2 border-black text-xs font-bold uppercase hover:bg-signal">Краны</button>
+          <button type="button" data-filter="truck" class="filter-btn px-3 py-1.5 border-2 border-black text-xs font-bold uppercase hover:bg-signal">Самосвалы</button>
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" id="fleetGrid">
+        <article data-type="excavator" class="fleet-item border-2 border-black group">
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Экскаватор" class="h-44 w-full object-cover border-b-2 border-black" />
+          <div class="p-4">
+            <p class="font-mono text-xs text-neutral-500 mb-1">CAT 320D · 22 т</p>
+            <h3 class="font-display uppercase text-xl mb-2">Экскаватор гусеничный</h3>
+            <p class="font-mono text-signal text-lg font-bold">от 28 000 ₽/смена</p>
+          </div>
+        </article>
+        <article data-type="crane" class="fleet-item border-2 border-black">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Кран" class="h-44 w-full object-cover border-b-2 border-black" />
+          <div class="p-4">
+            <p class="font-mono text-xs text-neutral-500 mb-1">Liebherr LTM · 50 т</p>
+            <h3 class="font-display uppercase text-xl mb-2">Автокран</h3>
+            <p class="font-mono text-signal text-lg font-bold">от 45 000 ₽/смена</p>
+          </div>
+        </article>
+        <article data-type="truck" class="fleet-item border-2 border-black">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" alt="Самосвал" class="h-44 w-full object-cover border-b-2 border-black" />
+          <div class="p-4">
+            <p class="font-mono text-xs text-neutral-500 mb-1">КАМАЗ 65115 · 15 м³</p>
+            <h3 class="font-display uppercase text-xl mb-2">Самосвал</h3>
+            <p class="font-mono text-signal text-lg font-bold">от 12 500 ₽/смена</p>
+          </div>
+        </article>
+        <article data-type="excavator" class="fleet-item border-2 border-black">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80" alt="Мини-экскаватор" class="h-44 w-full object-cover border-b-2 border-black" />
+          <div class="p-4">
+            <p class="font-mono text-xs text-neutral-500 mb-1">Kubota U55 · 5.5 т</p>
+            <h3 class="font-display uppercase text-xl mb-2">Мини-экскаватор</h3>
+            <p class="font-mono text-signal text-lg font-bold">от 16 000 ₽/смена</p>
+          </div>
+        </article>
+        <article data-type="crane" class="fleet-item border-2 border-black">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80" alt="Башенный кран" class="h-44 w-full object-cover border-b-2 border-black" />
+          <div class="p-4">
+            <p class="font-mono text-xs text-neutral-500 mb-1">Potain MDT · 8 т</p>
+            <h3 class="font-display uppercase text-xl mb-2">Башенный кран</h3>
+            <p class="font-mono text-signal text-lg font-bold">от 90 000 ₽/мес</p>
+          </div>
+        </article>
+        <article data-type="truck" class="fleet-item border-2 border-black">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80" alt="Тягач" class="h-44 w-full object-cover border-b-2 border-black" />
+          <div class="p-4">
+            <p class="font-mono text-xs text-neutral-500 mb-1">Volvo FH · трал</p>
+            <h3 class="font-display uppercase text-xl mb-2">Низкорамный трал</h3>
+            <p class="font-mono text-signal text-lg font-bold">от 18 000 ₽/рейс</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="geo" class="bg-neutral-100 border-y-4 border-black">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+        <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">02 / География</p>
+        <h2 class="font-display uppercase text-3xl mb-8">Работаем там, где копают</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="border-2 border-black bg-white p-4"><p class="font-mono text-signal font-bold">MSK</p><p class="text-sm mt-1">Москва и МО · база</p></div>
+          <div class="border-2 border-black bg-white p-4"><p class="font-mono text-signal font-bold">TVER</p><p class="text-sm mt-1">Тверь · филиал</p></div>
+          <div class="border-2 border-black bg-white p-4"><p class="font-mono text-signal font-bold">VRB</p><p class="text-sm mt-1">Воронеж · склад</p></div>
+          <div class="border-2 border-black bg-white p-4"><p class="font-mono text-signal font-bold">CFO+</p><p class="text-sm mt-1">Ещё 11 регионов</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cases" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">03 / Объекты</p>
+      <h2 class="font-display uppercase text-3xl mb-8">Не отзывы — смены на площадке</h2>
+      <div class="space-y-0 border-2 border-black">
+        <div class="grid md:grid-cols-12 border-b-2 border-black">
+          <div class="md:col-span-3 p-4 bg-black text-signal font-mono text-sm">ЖК «Северный»</div>
+          <div class="md:col-span-9 p-4"><strong>84 смены</strong> экскаваторов без простоя по вине техники · котлован 42 000 м³</div>
+        </div>
+        <div class="grid md:grid-cols-12 border-b-2 border-black">
+          <div class="md:col-span-3 p-4 bg-black text-signal font-mono text-sm">М-12 участок</div>
+          <div class="md:col-span-9 p-4"><strong>12 самосвалов</strong> в графике «окно 06:00–22:00» · 3 месяца</div>
+        </div>
+        <div class="grid md:grid-cols-12">
+          <div class="md:col-span-3 p-4 bg-black text-signal font-mono text-sm">Складской комплекс</div>
+          <div class="md:col-span-9 p-4"><strong>Башенный кран</strong> 7 месяцев · монтаж металлокаркаса</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-black text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20 grid lg:grid-cols-2 gap-10">
+        <div>
+          <h2 class="font-display uppercase text-3xl sm:text-4xl mb-4">Оптовый прайс за 15 минут</h2>
+          <p class="text-white/60 mb-6">Для генподрядчиков и снабжения: PDF с актуальными ставками, экипажем и доставкой.</p>
+          <p class="font-mono text-signal text-xl">8 800 555-01-01</p>
+        </div>
+        <form id="leadForm" class="border-2 border-signal p-6 space-y-4" novalidate>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider mb-1.5" for="name">Имя *</label>
+            <input id="name" required class="w-full bg-transparent border-2 border-white/30 px-3 py-2.5 text-sm focus:outline-none focus:border-signal" placeholder="Сергей" />
+            <p class="error hidden text-xs text-red-400 mt-1">Укажите имя</p>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider mb-1.5" for="company">Компания *</label>
+            <input id="company" required class="w-full bg-transparent border-2 border-white/30 px-3 py-2.5 text-sm focus:outline-none focus:border-signal" placeholder="ООО «Генподряд»" />
+            <p class="error hidden text-xs text-red-400 mt-1">Укажите компанию</p>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider mb-1.5" for="phone">Телефон *</label>
+            <input id="phone" type="tel" required class="w-full bg-transparent border-2 border-white/30 px-3 py-2.5 text-sm focus:outline-none focus:border-signal" placeholder="+7 ___ ___-__-__" />
+            <p class="error hidden text-xs text-red-400 mt-1">Введите корректный телефон</p>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider mb-1.5" for="email">Email</label>
+            <input id="email" type="email" class="w-full bg-transparent border-2 border-white/30 px-3 py-2.5 text-sm focus:outline-none focus:border-signal" placeholder=" снабжение@gen.ru" />
+            <p class="error hidden text-xs text-red-400 mt-1">Проверьте email</p>
+          </div>
+          <button type="submit" class="w-full py-3 bg-signal text-black font-bold uppercase tracking-wider hover:bg-signal-dark">Получить прайс</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t-4 border-black bg-neutral-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="font-display uppercase text-lg mb-2">СтройМашФлот</p>
+        <p class="text-neutral-600">Аренда и продажа спецтехники</p>
+      </div>
+      <div>
+        <p class="font-bold uppercase text-xs tracking-wider mb-2">Контакты</p>
+        <p class="font-mono">8 800 555-01-01</p>
+        <p>fleet@stroymash.example</p>
+      </div>
+      <div>
+        <p class="font-bold uppercase text-xs tracking-wider mb-2">Реквизиты</p>
+        <p>ООО «СтройМашФлот»</p>
+        <p>ИНН 5023456789 · ОГРН 1165023456789</p>
+        <p class="mt-3 text-xs"><a href="../../index.html" class="underline">← ко всем шаблонам</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70">
+    <div class="bg-white border-4 border-black max-w-md w-full p-8">
+      <p class="font-mono text-signal text-xs uppercase mb-2">OK</p>
+      <h3 class="font-display uppercase text-2xl mb-2">Заявка принята</h3>
+      <p class="text-neutral-600 mb-6">Диспетчер пришлёт PDF прайса на почту / WhatsApp.</p>
+      <button id="closeModal" class="w-full py-3 bg-black text-white font-bold uppercase">Закрыть</button>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById('menuBtn').onclick = () => document.getElementById('mobileMenu').classList.toggle('hidden');
+    document.querySelectorAll('#mobileMenu a').forEach(a => a.onclick = () => document.getElementById('mobileMenu').classList.add('hidden'));
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-black', 'text-white');
+          b.classList.add('border-black');
+        });
+        btn.classList.add('bg-black', 'text-white');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('.fleet-item').forEach(item => {
+          item.classList.toggle('hidden', f !== 'all' && item.dataset.type !== f);
+        });
+      };
+    });
+
+    const form = document.getElementById('leadForm');
+    const modal = document.getElementById('modal');
+    document.getElementById('closeModal').onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let ok = true;
+      const showErr = (el, cond) => {
+        const err = el.parentElement.querySelector('.error');
+        if (cond) { err.classList.remove('hidden'); ok = false; }
+        else { err.classList.add('hidden'); }
+      };
+      showErr(form.name, !form.name.value.trim());
+      showErr(form.company, !form.company.value.trim());
+      showErr(form.phone, !/^\+?[\d\s()-]{10,}$/.test(form.phone.value.trim()));
+      showErr(form.email, form.email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim()));
+      if (!ok) return;
+      form.reset();
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+    });
+  </script>
+</body>
+</html>

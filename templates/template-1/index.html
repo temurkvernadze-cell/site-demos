@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nordline Advisory — консалтинг для производств</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { accent: { DEFAULT: '#2563EB', dark: '#1D4ED8' } },
+          fontFamily: {
+            sans: ['"Inter Tight"', 'system-ui', 'sans-serif'],
+            display: ['"Instrument Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-neutral-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="font-display font-bold text-lg tracking-tight">Nordline<span class="text-accent">.</span></a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-600">
+        <a href="#calc" class="hover:text-neutral-900">Расчёт</a>
+        <a href="#services" class="hover:text-neutral-900">Услуги</a>
+        <a href="#cases" class="hover:text-neutral-900">Кейсы</a>
+        <a href="#contact" class="hover:text-neutral-900">Контакты</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+74951234567" class="hidden sm:inline text-sm font-medium text-neutral-700">+7 495 123-45-67</a>
+        <a href="#contact" class="hidden sm:inline-flex items-center px-4 py-2 text-sm font-semibold text-white bg-accent hover:bg-accent-dark transition">Запросить аудит</a>
+        <button id="menuBtn" class="md:hidden p-2 border border-neutral-200" aria-label="Меню">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-neutral-200 bg-white px-4 py-4 space-y-3 text-sm font-medium">
+      <a href="#calc" class="block py-2">Расчёт</a>
+      <a href="#services" class="block py-2">Услуги</a>
+      <a href="#cases" class="block py-2">Кейсы</a>
+      <a href="#contact" class="block py-2">Контакты</a>
+      <a href="tel:+74951234567" class="block py-2">+7 495 123-45-67</a>
+      <a href="#contact" class="inline-flex px-4 py-2 bg-accent text-white font-semibold">Запросить аудит</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24 pb-16 sm:pb-20">
+      <p class="text-xs font-semibold tracking-[0.18em] uppercase text-accent mb-5">B2B · Операционный консалтинг</p>
+      <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.75rem] font-bold tracking-tight leading-[1.05] max-w-4xl mb-6">
+        Сокращаем операционные издержки производств без остановки линии
+      </h1>
+      <p class="text-lg text-neutral-600 max-w-xl mb-8 leading-relaxed">
+        Диагностика цеха за 10 рабочих дней: узкие места, потери времени, план действий с цифрами — не презентация «для галочки».
+      </p>
+      <div class="flex flex-wrap gap-3 mb-14">
+        <a href="#calc" class="inline-flex items-center gap-2 px-5 py-3 bg-accent text-white font-semibold hover:bg-accent-dark transition">
+          Рассчитать стоимость <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#cases" class="inline-flex items-center gap-2 px-5 py-3 border border-neutral-300 font-semibold hover:border-neutral-900 transition">Смотреть кейсы</a>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-0 border-y border-neutral-200">
+        <div class="py-6 md:py-8 md:pr-6 border-b md:border-b-0 md:border-r border-neutral-200">
+          <p class="font-display text-3xl sm:text-4xl font-bold tracking-tight">−18%</p>
+          <p class="text-sm text-neutral-500 mt-1">среднее снижение затрат на смену</p>
+        </div>
+        <div class="py-6 md:py-8 md:px-6 border-b md:border-b-0 md:border-r border-neutral-200">
+          <p class="font-display text-3xl sm:text-4xl font-bold tracking-tight">47</p>
+          <p class="text-sm text-neutral-500 mt-1">заводов в портфеле за 5 лет</p>
+        </div>
+        <div class="py-6 md:py-8 md:px-6 border-b sm:border-b-0 md:border-r border-neutral-200">
+          <p class="font-display text-3xl sm:text-4xl font-bold tracking-tight">10</p>
+          <p class="text-sm text-neutral-500 mt-1">дней до первого отчёта</p>
+        </div>
+        <div class="py-6 md:py-8 md:pl-6">
+          <p class="font-display text-3xl sm:text-4xl font-bold tracking-tight">NPS 72</p>
+          <p class="text-sm text-neutral-500 mt-1">по опросу клиентов 2025</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator -->
+    <section id="calc" class="bg-neutral-50 border-y border-neutral-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+          <div>
+            <p class="text-xs font-semibold tracking-[0.18em] uppercase text-accent mb-3">Калькулятор</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-4">Оценка стоимости аудита за 30 секунд</h2>
+            <p class="text-neutral-600 max-w-md">Без менеджера и «оставьте заявку — перезвоним». Сразу видите ориентир бюджета.</p>
+          </div>
+          <div class="bg-white border border-neutral-200 p-6 sm:p-8">
+            <label class="block text-sm font-medium mb-2">Численность на площадке</label>
+            <input id="empRange" type="range" min="20" max="500" value="120" class="w-full accent-blue-600 mb-2" />
+            <div class="flex justify-between text-sm text-neutral-500 mb-6">
+              <span>20</span>
+              <span id="empVal" class="font-semibold text-neutral-900">120 чел.</span>
+              <span>500+</span>
+            </div>
+
+            <label class="block text-sm font-medium mb-2">Тип площадки</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6" id="siteType">
+              <button type="button" data-mult="1" class="site-btn border border-neutral-900 bg-neutral-900 text-white px-3 py-2.5 text-sm font-medium">Цех / производство</button>
+              <button type="button" data-mult="0.85" class="site-btn border border-neutral-200 px-3 py-2.5 text-sm font-medium hover:border-neutral-400">Склад / логистика</button>
+              <button type="button" data-mult="1.15" class="site-btn border border-neutral-200 px-3 py-2.5 text-sm font-medium hover:border-neutral-400">Несколько площадок</button>
+            </div>
+
+            <label class="block text-sm font-medium mb-2">Глубина</label>
+            <select id="depth" class="w-full border border-neutral-200 px-3 py-2.5 text-sm mb-8 bg-white">
+              <option value="1">Экспресс-диагностика (5 дней)</option>
+              <option value="1.4" selected>Полный операционный аудит (10 дней)</option>
+              <option value="1.8">Аудит + сопровождение внедрения (30 дней)</option>
+            </select>
+
+            <div class="flex items-end justify-between gap-4 border-t border-neutral-200 pt-6">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-neutral-500 mb-1">Ориентир</p>
+                <p class="font-display text-3xl font-bold tracking-tight">от <span id="priceOut">480</span> тыс. ₽</p>
+              </div>
+              <a href="#contact" class="shrink-0 px-4 py-2.5 bg-accent text-white text-sm font-semibold hover:bg-accent-dark">Зафиксировать</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <p class="text-xs font-semibold tracking-[0.18em] uppercase text-accent mb-3">Услуги</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-10 max-w-lg">Три формата работы — без пакетов «всё включено»</h2>
+      <div class="divide-y divide-neutral-200 border-y border-neutral-200">
+        <article class="py-8 grid md:grid-cols-12 gap-4 md:gap-8 items-start">
+          <span class="md:col-span-1 font-mono text-sm text-neutral-400">01</span>
+          <h3 class="md:col-span-4 font-display text-xl font-semibold">Операционный аудит</h3>
+          <p class="md:col-span-7 text-neutral-600">Карта потерь по сменам, загрузке оборудования и согласованиям. На выходе — список действий с ROI и владельцами.</p>
+        </article>
+        <article class="py-8 grid md:grid-cols-12 gap-4 md:gap-8 items-start">
+          <span class="md:col-span-1 font-mono text-sm text-neutral-400">02</span>
+          <h3 class="md:col-span-4 font-display text-xl font-semibold">Перестройка процессов</h3>
+          <p class="md:col-span-7 text-neutral-600">Внедряем изменения вместе с мастерами смены: стандарты, визуальный контроль, регламенты передачи смены.</p>
+        </article>
+        <article class="py-8 grid md:grid-cols-12 gap-4 md:gap-8 items-start">
+          <span class="md:col-span-1 font-mono text-sm text-neutral-400">03</span>
+          <h3 class="md:col-span-4 font-display text-xl font-semibold">Сопровождение KPI</h3>
+          <p class="md:col-span-7 text-neutral-600">Еженедельные разборы метрик 8–12 недель, пока новые практики не закрепятся без внешнего давления.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section id="cases" class="bg-neutral-950 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+        <p class="text-xs font-semibold tracking-[0.18em] uppercase text-blue-400 mb-3">Кейсы</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-10">Цифры, которые можно проверить</h2>
+        <div class="grid md:grid-cols-2 gap-px bg-neutral-800">
+          <article class="bg-neutral-950 p-6 sm:p-8">
+            <p class="text-sm text-neutral-400 mb-3">Металлообработка · 280 сотрудников</p>
+            <p class="font-display text-2xl font-semibold mb-3">Цикл заказа сократился с 14 до 9 дней</p>
+            <p class="text-neutral-400 text-sm leading-relaxed">Убрали двойные согласования ОТК и перестроили очередь на лазерном раскрое.</p>
+          </article>
+          <article class="bg-neutral-950 p-6 sm:p-8">
+            <p class="text-sm text-neutral-400 mb-3">Пищевое производство · 3 смены</p>
+            <p class="font-display text-2xl font-semibold mb-3">Простой линии −22% за квартал</p>
+            <p class="text-neutral-400 text-sm leading-relaxed">Ввели чек-листы переналадки и резерв оснастки на критичных узлах.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead form -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+        <div>
+          <p class="text-xs font-semibold tracking-[0.18em] uppercase text-accent mb-3">Заявка</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-4">Запросите аудит площадки</h2>
+          <p class="text-neutral-600 mb-6">Ответим в рабочий день, уточним объём и пришлём коммерческое предложение без «созвона ради созвона».</p>
+          <ul class="space-y-3 text-sm text-neutral-600">
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> NDA по запросу до старта</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Выезд по РФ и СНГ</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Работаем с ООО и холдингами</li>
+          </ul>
+        </div>
+        <form id="leadForm" class="border border-neutral-200 p-6 sm:p-8 space-y-4" novalidate>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="name">Имя *</label>
+            <input id="name" name="name" required class="w-full border border-neutral-200 px-3 py-2.5 text-sm focus:outline-none focus:border-accent" placeholder="Алексей" />
+            <p class="error hidden text-xs text-red-600 mt-1">Укажите имя</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="company">Компания *</label>
+            <input id="company" name="company" required class="w-full border border-neutral-200 px-3 py-2.5 text-sm focus:outline-none focus:border-accent" placeholder="ООО «Завод»" />
+            <p class="error hidden text-xs text-red-600 mt-1">Укажите компанию</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="phone">Телефон *</label>
+            <input id="phone" name="phone" type="tel" required class="w-full border border-neutral-200 px-3 py-2.5 text-sm focus:outline-none focus:border-accent" placeholder="+7 ___ ___-__-__" />
+            <p class="error hidden text-xs text-red-600 mt-1">Введите корректный телефон</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5" for="email">Email</label>
+            <input id="email" name="email" type="email" class="w-full border border-neutral-200 px-3 py-2.5 text-sm focus:outline-none focus:border-accent" placeholder="name@company.ru" />
+            <p class="error hidden text-xs text-red-600 mt-1">Проверьте email</p>
+          </div>
+          <button type="submit" class="w-full py-3 bg-accent text-white font-semibold hover:bg-accent-dark transition">Отправить заявку</button>
+          <p class="text-xs text-neutral-500">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-neutral-200 bg-neutral-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+      <div>
+        <p class="font-display font-bold text-lg mb-2">Nordline.</p>
+        <p class="text-neutral-500">Операционный консалтинг для производств</p>
+      </div>
+      <div class="text-neutral-600 space-y-1">
+        <p class="font-medium text-neutral-900 mb-2">Контакты</p>
+        <p>+7 495 123-45-67</p>
+        <p>hello@nordline.example</p>
+        <p>Москва, Пресненская наб., 12</p>
+      </div>
+      <div class="text-neutral-600 space-y-1 sm:col-span-2 lg:col-span-2">
+        <p class="font-medium text-neutral-900 mb-2">Реквизиты</p>
+        <p>ООО «Нордлайн Эдвайзори»</p>
+        <p>ИНН 7701234567 · КПП 770101001 · ОГРН 1177746123456</p>
+        <p class="text-xs text-neutral-400 mt-4">Шаблон для портфолио · <a href="../../index.html" class="underline">ко всем шаблонам</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success modal -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/40">
+    <div class="bg-white max-w-md w-full p-8 shadow-xl">
+      <div class="w-12 h-12 bg-blue-50 text-accent flex items-center justify-center mb-4">
+        <i data-lucide="check" class="w-6 h-6"></i>
+      </div>
+      <h3 class="font-display text-2xl font-bold mb-2">Заявка принята</h3>
+      <p class="text-neutral-600 mb-6">Мы свяжемся в ближайший рабочий день и уточним детали площадки.</p>
+      <button id="closeModal" class="w-full py-3 bg-neutral-900 text-white font-semibold">Закрыть</button>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    let siteMult = 1;
+    const empRange = document.getElementById('empRange');
+    const empVal = document.getElementById('empVal');
+    const depth = document.getElementById('depth');
+    const priceOut = document.getElementById('priceOut');
+
+    function calc() {
+      const emp = +empRange.value;
+      empVal.textContent = emp + ' чел.';
+      const base = 180 + emp * 1.6;
+      const total = Math.round(base * siteMult * +depth.value / 10) * 10;
+      priceOut.textContent = total.toLocaleString('ru-RU');
+    }
+    empRange.addEventListener('input', calc);
+    depth.addEventListener('change', calc);
+    document.querySelectorAll('.site-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.site-btn').forEach(b => {
+          b.classList.remove('border-neutral-900', 'bg-neutral-900', 'text-white');
+          b.classList.add('border-neutral-200');
+        });
+        btn.classList.add('border-neutral-900', 'bg-neutral-900', 'text-white');
+        btn.classList.remove('border-neutral-200');
+        siteMult = +btn.dataset.mult;
+        calc();
+      });
+    });
+    calc();
+
+    const form = document.getElementById('leadForm');
+    const modal = document.getElementById('modal');
+    document.getElementById('closeModal').addEventListener('click', () => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let ok = true;
+      const name = form.name;
+      const company = form.company;
+      const phone = form.phone;
+      const email = form.email;
+
+      const showErr = (el, cond) => {
+        const err = el.parentElement.querySelector('.error');
+        if (cond) { err.classList.remove('hidden'); el.classList.add('border-red-500'); ok = false; }
+        else { err.classList.add('hidden'); el.classList.remove('border-red-500'); }
+      };
+
+      showErr(name, !name.value.trim());
+      showErr(company, !company.value.trim());
+      showErr(phone, !/^\+?[\d\s()-]{10,}$/.test(phone.value.trim()));
+      showErr(email, email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()));
+
+      if (!ok) return;
+      form.reset();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

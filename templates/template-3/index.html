@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Клиника «Тихая» — спокойная стоматология</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: { DEFAULT: '#F4EFE6', deep: '#E8DFD0' },
+            sage: { DEFAULT: '#6B8F71', dark: '#55755B' },
+            ink: '#1E2A24',
+            navy: '#243B55',
+          },
+          fontFamily: {
+            sans: ['"Outfit"', 'system-ui', 'sans-serif'],
+            display: ['"Fraunces"', 'Georgia', 'serif'],
+          },
+          borderRadius: { '3xl': '1.5rem', '4xl': '2rem' },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+</head>
+<body class="bg-sand text-ink font-sans antialiased">
+  <header class="sticky top-0 z-40 bg-sand/90 backdrop-blur border-b border-ink/5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="font-display text-xl font-semibold tracking-tight">Тихая</a>
+      <nav class="hidden md:flex items-center gap-7 text-sm text-ink/70 font-medium">
+        <a href="#before-after" class="hover:text-ink">Было / Стало</a>
+        <a href="#plans" class="hover:text-ink">Услуги</a>
+        <a href="#team" class="hover:text-ink">Врачи</a>
+        <a href="#book" class="hover:text-ink">Запись</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+74951112233" class="hidden sm:inline text-sm font-medium text-navy">+7 495 111-22-33</a>
+        <a href="#book" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-sage text-white text-sm font-semibold hover:bg-sage-dark transition">Записаться</a>
+        <button id="menuBtn" class="md:hidden p-2 rounded-xl border border-ink/10" aria-label="Меню"><i data-lucide="menu" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-ink/5 px-4 py-4 space-y-3 text-sm font-medium">
+      <a href="#before-after" class="block py-2">Было / Стало</a>
+      <a href="#plans" class="block py-2">Услуги</a>
+      <a href="#team" class="block py-2">Врачи</a>
+      <a href="#book" class="block py-2">Запись</a>
+      <a href="#book" class="inline-flex px-4 py-2 rounded-full bg-sage text-white font-semibold">Записаться</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-10">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-sm font-medium text-sage mb-3">Стоматология для взрослых · без спешки</p>
+          <h1 class="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08] mb-5">
+            Лечим зубы так, чтобы вы выходили спокойнее, чем заходили
+          </h1>
+          <p class="text-ink/60 text-lg font-light max-w-md mb-8">
+            Понятный план на первом визите, фиксированные цены в карточке услуги и врачи, которые объясняют простыми словами.
+          </p>
+          <div class="flex flex-wrap gap-3 mb-10">
+            <a href="#book" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-sage text-white font-semibold hover:bg-sage-dark transition">Записаться на приём</a>
+            <a href="#plans" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-ink/15 font-semibold hover:border-ink/40 transition">Смотреть услуги</a>
+          </div>
+          <div class="grid grid-cols-3 gap-4">
+            <div><p class="font-display text-2xl font-semibold">12 лет</p><p class="text-xs text-ink/50 mt-0.5">на одном адресе</p></div>
+            <div><p class="font-display text-2xl font-semibold">4.9</p><p class="text-xs text-ink/50 mt-0.5">рейтинг на картах</p></div>
+            <div><p class="font-display text-2xl font-semibold">0</p><p class="text-xs text-ink/50 mt-0.5">скрытых доплат в прайсе</p></div>
+          </div>
+        </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1100&q=80" alt="Врач и пациент" class="w-full h-[380px] sm:h-[460px] object-cover rounded-4xl" />
+          <div class="absolute -bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:w-56 bg-white rounded-3xl p-4 shadow-lg shadow-ink/5">
+            <p class="text-xs text-ink/50 mb-1">Следующий слот</p>
+            <p class="font-semibold">Завтра · 11:30</p>
+            <p class="text-sm text-sage mt-1">Терапия · Елена М.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before / After -->
+    <section id="before-after" class="bg-sand-deep/60 border-y border-ink/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+        <p class="text-sm font-medium text-sage mb-2">Было / Стало</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight mb-10 max-w-lg">Как мы убираем страх перед стоматологом</h2>
+        <div class="grid md:grid-cols-2 gap-4">
+          <div class="rounded-3xl bg-white/70 border border-ink/5 p-6 sm:p-8">
+            <p class="text-xs uppercase tracking-wider text-ink/40 mb-4">Было</p>
+            <ul class="space-y-3 text-ink/70">
+              <li class="flex gap-3"><i data-lucide="x" class="w-5 h-5 text-red-400 shrink-0"></i> Непонятный счёт после приёма</li>
+              <li class="flex gap-3"><i data-lucide="x" class="w-5 h-5 text-red-400 shrink-0"></i> «Потом решим» без плана лечения</li>
+              <li class="flex gap-3"><i data-lucide="x" class="w-5 h-5 text-red-400 shrink-0"></i> Ожидание в коридоре без времени</li>
+            </ul>
+          </div>
+          <div class="rounded-3xl bg-navy text-white p-6 sm:p-8">
+            <p class="text-xs uppercase tracking-wider text-white/50 mb-4">Стало</p>
+            <ul class="space-y-3 text-white/90">
+              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-sage shrink-0"></i> Смета до начала работ — на экране и в PDF</li>
+              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-sage shrink-0"></i> План на 1–3 визита с приоритетами</li>
+              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-sage shrink-0"></i> Слот ±10 минут, чай и плед в зоне ожидания</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plans -->
+    <section id="plans" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight mb-3">Услуги без мелкого шрифта</h2>
+      <p class="text-ink/55 mb-10 max-w-lg">Цена в карточке — та, что будет в договоре. Расходники и анестезия уже включены.</p>
+      <div class="grid md:grid-cols-3 gap-4">
+        <article class="rounded-3xl bg-white border border-ink/5 p-6 flex flex-col">
+          <h3 class="font-display text-xl font-semibold mb-2">Гигиена</h3>
+          <p class="text-ink/55 text-sm mb-6 flex-1">Ультразвук + AirFlow, подбор пасты и контроль через 6 месяцев.</p>
+          <p class="font-display text-3xl font-semibold mb-1">4 900 ₽</p>
+          <p class="text-xs text-ink/40 mb-4">всё включено</p>
+          <a href="#book" class="text-center py-2.5 rounded-full bg-sand-deep font-semibold text-sm hover:bg-sage hover:text-white transition">Выбрать</a>
+        </article>
+        <article class="rounded-3xl bg-sage text-white p-6 flex flex-col shadow-xl shadow-sage/20">
+          <p class="text-xs uppercase tracking-wider text-white/70 mb-2">Чаще выбирают</p>
+          <h3 class="font-display text-xl font-semibold mb-2">Лечение кариеса</h3>
+          <p class="text-white/80 text-sm mb-6 flex-1">Диагностика, анестезия, пломба светового отверждения, полировка.</p>
+          <p class="font-display text-3xl font-semibold mb-1">от 6 500 ₽</p>
+          <p class="text-xs text-white/60 mb-4">за зуб · без доплат</p>
+          <a href="#book" class="text-center py-2.5 rounded-full bg-white text-sage font-semibold text-sm hover:bg-sand transition">Выбрать</a>
+        </article>
+        <article class="rounded-3xl bg-white border border-ink/5 p-6 flex flex-col">
+          <h3 class="font-display text-xl font-semibold mb-2">Протезирование</h3>
+          <p class="text-ink/55 text-sm mb-6 flex-1">Коронки и виниры: 3D-скан, примерка, гарантия 2 года.</p>
+          <p class="font-display text-3xl font-semibold mb-1">от 28 000 ₽</p>
+          <p class="text-xs text-ink/40 mb-4">за единицу</p>
+          <a href="#book" class="text-center py-2.5 rounded-full bg-sand-deep font-semibold text-sm hover:bg-sage hover:text-white transition">Выбрать</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="bg-white/50 border-y border-ink/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+        <h2 class="font-display text-3xl font-semibold tracking-tight mb-8">Врачи, которых видно</h2>
+        <div class="grid sm:grid-cols-3 gap-4">
+          <figure class="rounded-3xl overflow-hidden bg-sand-deep">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80" alt="Елена" class="h-56 w-full object-cover" />
+            <figcaption class="p-4"><p class="font-semibold">Елена Морозова</p><p class="text-sm text-ink/50">Терапевт · 14 лет</p></figcaption>
+          </figure>
+          <figure class="rounded-3xl overflow-hidden bg-sand-deep">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=80" alt="Артём" class="h-56 w-full object-cover" />
+            <figcaption class="p-4"><p class="font-semibold">Артём Ким</p><p class="text-sm text-ink/50">Ортопед · 11 лет</p></figcaption>
+          </figure>
+          <figure class="rounded-3xl overflow-hidden bg-sand-deep">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=80" alt="Мария" class="h-56 w-full object-cover" />
+            <figcaption class="p-4"><p class="font-semibold">Мария Светлова</p><p class="text-sm text-ink/50">Гигиенист · 8 лет</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-step booking -->
+    <section id="book" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <div class="rounded-4xl bg-navy text-white p-6 sm:p-10 grid lg:grid-cols-2 gap-10">
+        <div>
+          <h2 class="font-display text-3xl font-semibold tracking-tight mb-3">Запись за 2 шага</h2>
+          <p class="text-white/60 mb-6">Без регистрации и звонка «для подтверждения» в неудобное время.</p>
+          <div class="flex gap-3 text-sm">
+            <button type="button" id="step1Tab" class="step-tab px-4 py-2 rounded-full bg-white text-navy font-semibold">1. Услуга</button>
+            <button type="button" id="step2Tab" class="step-tab px-4 py-2 rounded-full bg-white/10 font-semibold">2. Контакты</button>
+          </div>
+        </div>
+        <form id="leadForm" class="space-y-4" novalidate>
+          <div id="step1">
+            <label class="block text-sm text-white/60 mb-2">Что нужно?</label>
+            <div class="grid gap-2" id="servicePick">
+              <button type="button" data-service="Гигиена" class="svc text-left px-4 py-3 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10">Гигиена · 4 900 ₽</button>
+              <button type="button" data-service="Кариес" class="svc text-left px-4 py-3 rounded-2xl border border-white bg-white text-navy font-medium">Лечение кариеса · от 6 500 ₽</button>
+              <button type="button" data-service="Протез" class="svc text-left px-4 py-3 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10">Протезирование · от 28 000 ₽</button>
+            </div>
+            <button type="button" id="toStep2" class="mt-4 w-full py-3 rounded-full bg-sage font-semibold hover:bg-sage-dark transition">Далее</button>
+          </div>
+          <div id="step2" class="hidden space-y-4">
+            <input type="hidden" id="service" name="service" value="Кариес" />
+            <div>
+              <label class="block text-sm text-white/60 mb-1.5" for="name">Имя *</label>
+              <input id="name" required class="w-full rounded-2xl bg-white/10 border border-white/15 px-4 py-3 text-sm focus:outline-none focus:border-sage" placeholder="Анна" />
+              <p class="error hidden text-xs text-red-300 mt-1">Укажите имя</p>
+            </div>
+            <div>
+              <label class="block text-sm text-white/60 mb-1.5" for="phone">Телефон *</label>
+              <input id="phone" type="tel" required class="w-full rounded-2xl bg-white/10 border border-white/15 px-4 py-3 text-sm focus:outline-none focus:border-sage" placeholder="+7 ___ ___-__-__" />
+              <p class="error hidden text-xs text-red-300 mt-1">Введите корректный телефон</p>
+            </div>
+            <div>
+              <label class="block text-sm text-white/60 mb-1.5" for="email">Email</label>
+              <input id="email" type="email" class="w-full rounded-2xl bg-white/10 border border-white/15 px-4 py-3 text-sm focus:outline-none focus:border-sage" placeholder="anna@mail.ru" />
+              <p class="error hidden text-xs text-red-300 mt-1">Проверьте email</p>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" id="backStep1" class="px-4 py-3 rounded-full border border-white/20 font-semibold">Назад</button>
+              <button type="submit" class="flex-1 py-3 rounded-full bg-sage font-semibold hover:bg-sage-dark transition">Отправить запись</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-ink/5 bg-sand-deep/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8 text-sm text-ink/60">
+      <div>
+        <p class="font-display text-xl text-ink font-semibold mb-2">Тихая</p>
+        <p>Стоматологическая клиника</p>
+      </div>
+      <div>
+        <p class="text-ink font-medium mb-2">Контакты</p>
+        <p>+7 495 111-22-33</p>
+        <p>Москва, ул. Садовая, 14</p>
+      </div>
+      <div>
+        <p class="text-ink font-medium mb-2">Реквизиты</p>
+        <p>ООО «Клиника Тихая»</p>
+        <p>ИНН 7701987654 · ОГРН 1187746987654 · Лицензия Л041-01137</p>
+        <p class="mt-3 text-xs"><a href="../../index.html" class="text-sage underline">← ко всем шаблонам</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/40 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-md w-full p-8">
+      <div class="w-12 h-12 rounded-2xl bg-sage/15 text-sage flex items-center justify-center mb-4"><i data-lucide="check" class="w-6 h-6"></i></div>
+      <h3 class="font-display text-2xl font-semibold mb-2">Заявка принята</h3>
+      <p class="text-ink/60 mb-6">Администратор подтвердит слот в WhatsApp или по звонку в течение часа.</p>
+      <button id="closeModal" class="w-full py-3 rounded-full bg-navy text-white font-semibold">Закрыть</button>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById('menuBtn').onclick = () => document.getElementById('mobileMenu').classList.toggle('hidden');
+    document.querySelectorAll('#mobileMenu a').forEach(a => a.onclick = () => document.getElementById('mobileMenu').classList.add('hidden'));
+
+    const step1 = document.getElementById('step1');
+    const step2 = document.getElementById('step2');
+    const step1Tab = document.getElementById('step1Tab');
+    const step2Tab = document.getElementById('step2Tab');
+    const serviceInput = document.getElementById('service');
+
+    function goStep(n) {
+      if (n === 1) {
+        step1.classList.remove('hidden'); step2.classList.add('hidden');
+        step1Tab.className = 'step-tab px-4 py-2 rounded-full bg-white text-navy font-semibold';
+        step2Tab.className = 'step-tab px-4 py-2 rounded-full bg-white/10 font-semibold';
+      } else {
+        step1.classList.add('hidden'); step2.classList.remove('hidden');
+        step2Tab.className = 'step-tab px-4 py-2 rounded-full bg-white text-navy font-semibold';
+        step1Tab.className = 'step-tab px-4 py-2 rounded-full bg-white/10 font-semibold';
+      }
+    }
+    document.getElementById('toStep2').onclick = () => goStep(2);
+    document.getElementById('backStep1').onclick = () => goStep(1);
+    step1Tab.onclick = () => goStep(1);
+    step2Tab.onclick = () => goStep(2);
+
+    document.querySelectorAll('.svc').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.svc').forEach(b => {
+          b.className = 'svc text-left px-4 py-3 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10';
+        });
+        btn.className = 'svc text-left px-4 py-3 rounded-2xl border border-white bg-white text-navy font-medium';
+        serviceInput.value = btn.dataset.service;
+      };
+    });
+
+    const form = document.getElementById('leadForm');
+    const modal = document.getElementById('modal');
+    document.getElementById('closeModal').onclick = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let ok = true;
+      const showErr = (el, cond) => {
+        const err = el.parentElement.querySelector('.error');
+        if (cond) { err.classList.remove('hidden'); ok = false; }
+        else { err.classList.add('hidden'); }
+      };
+      showErr(form.name, !form.name.value.trim());
+      showErr(form.phone, !/^\+?[\d\s()-]{10,}$/.test(form.phone.value.trim()));
+      showErr(form.email, form.email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim()));
+      if (!ok) return;
+      form.reset(); goStep(1);
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>До / После — кейсы Кирова + МегаСпорт</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Syne"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased">
+  <div class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="absolute -top-24 left-0 w-96 h-96 rounded-full bg-lime-400/10 blur-3xl"></div>
+    <div class="absolute top-1/3 right-0 w-80 h-80 rounded-full bg-sky-500/10 blur-3xl"></div>
+  </div>
+
+  <main class="relative max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+    <header class="mb-10 md:mb-14 max-w-3xl">
+      <p class="text-xs font-semibold tracking-[0.2em] uppercase text-lime-400 mb-3">Киров · сравнение кейсов</p>
+      <h1 class="font-display text-4xl md:text-5xl font-bold tracking-tight mb-4">До / После: что улучшаем и почему</h1>
+      <p class="text-zinc-400 text-lg leading-relaxed">
+        Шесть реальных сайтов Кирова и области. Слева — исходный облик (оригинал или стилизация «ДО»),
+        справа — концепт редизайна. Это портфолио-демо, не официальные сайты организаций.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3 text-sm">
+        <a href="index.html" class="px-4 py-2 rounded-lg border border-zinc-700 hover:border-zinc-500 transition">← Шаблоны лендингов</a>
+        <a href="kirov-redesigns/index.html" class="px-4 py-2 rounded-lg border border-zinc-700 hover:border-zinc-500 transition">Витрина редизайнов</a>
+      </div>
+    </header>
+
+    <nav class="mb-12 flex flex-wrap gap-2 text-sm">
+      <a href="#turmaster" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 hover:border-lime-500/40">01 ТурМастер</a>
+      <a href="#selenadent" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 hover:border-lime-500/40">02 Селенадент</a>
+      <a href="#urprof" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 hover:border-lime-500/40">03 ЮрПРОФ</a>
+      <a href="#styling" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 hover:border-lime-500/40">04 Стайлинг</a>
+      <a href="#znak" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 hover:border-lime-500/40">05 Знак качества</a>
+      <a href="#megasport" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 hover:border-lime-500/40">06 МегаСпорт</a>
+    </nav>
+
+    <!-- 01 TurMaster -->
+    <article id="turmaster" class="mb-16 scroll-mt-8">
+      <div class="flex flex-wrap items-baseline gap-3 mb-4">
+        <span class="font-mono text-lime-400 text-sm">01 · туризм</span>
+        <h2 class="font-display text-2xl md:text-3xl font-bold">ТурМастер</h2>
+        <span class="text-sm text-zinc-500">Турагентство · Киров</span>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-4 mb-6">
+        <div class="rounded-2xl border border-zinc-800 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-rose-400">ДО</span>
+            <a href="http://turmaster-kirov.narod.ru/" target="_blank" rel="noopener" class="hover:text-zinc-300 underline">оригинал</a>
+          </div>
+          <iframe title="До ТурМастер" src="kirov-redesigns/before/01-turmaster.html" class="w-full h-72 bg-white" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/before/01-turmaster.html" class="text-zinc-400 hover:text-white">Открыть архив облика →</a></div>
+        </div>
+        <div class="rounded-2xl border border-lime-500/30 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-lime-400">ПОСЛЕ</span>
+            <a href="kirov-redesigns/01-turmaster/index.html" class="hover:text-zinc-300 underline">редизайн</a>
+          </div>
+          <iframe title="После ТурМастер" src="kirov-redesigns/01-turmaster/index.html" class="w-full h-72 bg-slate-950" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/01-turmaster/index.html" class="text-lime-400 hover:text-lime-300">Открыть редизайн →</a></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 md:p-6">
+        <h3 class="font-semibold text-lime-400 mb-3 flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4"></i> Что улучшаем и почему</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><strong class="text-white">Убираем narod.ru и табличный layout</strong> — Web 1.0 не читается на телефоне; туристу нужен быстрый путь к консультации.</li>
+          <li><strong class="text-white">Brand-first герой «ТурМастер»</strong> — вместо синего градиента и меню слева бренд и горизонт задают атмосферу отдыха.</li>
+          <li><strong class="text-white">Четыре сценария вместо «простыни» стран</strong> — море / экскурсии / школьные / актив проще, чем список из 40 направлений.</li>
+          <li><strong class="text-white">Один CTA + телефон + email</strong> — «Подобрать тур» короче каталога без иерархии.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 02 Selenadent -->
+    <article id="selenadent" class="mb-16 scroll-mt-8">
+      <div class="flex flex-wrap items-baseline gap-3 mb-4">
+        <span class="font-mono text-lime-400 text-sm">02 · ООО</span>
+        <h2 class="font-display text-2xl md:text-3xl font-bold">Селенадент</h2>
+        <span class="text-sm text-zinc-500">Стоматология</span>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-4 mb-6">
+        <div class="rounded-2xl border border-zinc-800 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-rose-400">ДО</span>
+            <a href="https://selenadent.wixsite.com/selenadent" target="_blank" rel="noopener" class="hover:text-zinc-300 underline">оригинал</a>
+          </div>
+          <iframe title="До Селенадент" src="kirov-redesigns/before/02-selenadent.html" class="w-full h-72 bg-white" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/before/02-selenadent.html" class="text-zinc-400 hover:text-white">Открыть архив облика →</a></div>
+        </div>
+        <div class="rounded-2xl border border-lime-500/30 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-lime-400">ПОСЛЕ</span>
+            <a href="kirov-redesigns/02-selenadent/index.html" class="hover:text-zinc-300 underline">редизайн</a>
+          </div>
+          <iframe title="После Селенадент" src="kirov-redesigns/02-selenadent/index.html" class="w-full h-72 bg-stone-100" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/02-selenadent/index.html" class="text-lime-400 hover:text-lime-300">Открыть редизайн →</a></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 md:p-6">
+        <h3 class="font-semibold text-lime-400 mb-3 flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4"></i> Что улучшаем и почему</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><strong class="text-white">Убираем бесплатный Wix-баннер и шаблон ~2011</strong> — реклама конструктора на медсайте подрывает ощущение лицензированной клиники.</li>
+          <li><strong class="text-white">Brand-first герой без накладок поверх фото</strong> — пациент видит название, оффер и запись, а не серый блок «ВСЕСТОРОННЯЯ ЗАБОТА».</li>
+          <li><strong class="text-white">Чёткий CTA «Записаться» + расписание</strong> — снижает барьер «позвоню потом».</li>
+          <li><strong class="text-white">Обновляем © 2011 и визуальный язык</strong> — старый копирайт = сигнал «сайт заброшен», даже если клиника работает.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 03 Urprof -->
+    <article id="urprof" class="mb-16 scroll-mt-8">
+      <div class="flex flex-wrap items-baseline gap-3 mb-4">
+        <span class="font-mono text-lime-400 text-sm">03 · ООО</span>
+        <h2 class="font-display text-2xl md:text-3xl font-bold">ЮрПРОФ</h2>
+        <span class="text-sm text-zinc-500">Юридические услуги</span>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-4 mb-6">
+        <div class="rounded-2xl border border-zinc-800 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-rose-400">ДО</span>
+            <a href="https://urprof43.ru/" target="_blank" rel="noopener" class="hover:text-zinc-300 underline">оригинал</a>
+          </div>
+          <iframe title="До ЮрПРОФ" src="kirov-redesigns/before/03-urprof.html" class="w-full h-72 bg-white" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/before/03-urprof.html" class="text-zinc-400 hover:text-white">Открыть архив облика →</a></div>
+        </div>
+        <div class="rounded-2xl border border-lime-500/30 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-lime-400">ПОСЛЕ</span>
+            <a href="kirov-redesigns/03-urprof/index.html" class="hover:text-zinc-300 underline">редизайн</a>
+          </div>
+          <iframe title="После ЮрПРОФ" src="kirov-redesigns/03-urprof/index.html" class="w-full h-72 bg-stone-50" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/03-urprof/index.html" class="text-lime-400 hover:text-lime-300">Открыть редизайн →</a></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 md:p-6">
+        <h3 class="font-semibold text-lime-400 mb-3 flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4"></i> Что улучшаем и почему</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><strong class="text-white">Разгружаем хедер из 8 ссылок + контакты + слоган</strong> — в стрессе (спор, наследство) нужна одна кнопка консультации.</li>
+          <li><strong class="text-white">Отказываемся от «золота / меча / канцелярита mid-2010s»</strong> — штамп юрфирм снижает дифференциацию.</li>
+          <li><strong class="text-white">Один headline + практика списком</strong> — сначала доверие и направление, прайс — следующий шаг.</li>
+          <li><strong class="text-white">Убираем акцент на @yandex.ru в шапке</strong> — публичная почта на первом экране выглядит непрофессионально.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 04 Styling -->
+    <article id="styling" class="mb-16 scroll-mt-8">
+      <div class="flex flex-wrap items-baseline gap-3 mb-4">
+        <span class="font-mono text-lime-400 text-sm">04 · фабрика</span>
+        <h2 class="font-display text-2xl md:text-3xl font-bold">Стайлинг</h2>
+        <span class="text-sm text-zinc-500">Мебель</span>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-4 mb-6">
+        <div class="rounded-2xl border border-zinc-800 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-rose-400">ДО</span>
+            <a href="https://www.styling-mebel.ru/" target="_blank" rel="noopener" class="hover:text-zinc-300 underline">оригинал</a>
+          </div>
+          <iframe title="До Стайлинг" src="kirov-redesigns/before/04-styling.html" class="w-full h-72 bg-white" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/before/04-styling.html" class="text-zinc-400 hover:text-white">Открыть архив облика →</a></div>
+        </div>
+        <div class="rounded-2xl border border-lime-500/30 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-lime-400">ПОСЛЕ</span>
+            <a href="kirov-redesigns/04-styling/index.html" class="hover:text-zinc-300 underline">редизайн</a>
+          </div>
+          <iframe title="После Стайлинг" src="kirov-redesigns/04-styling/index.html" class="w-full h-72 bg-stone-100" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/04-styling/index.html" class="text-lime-400 hover:text-lime-300">Открыть редизайн →</a></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 md:p-6">
+        <h3 class="font-semibold text-lime-400 mb-3 flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4"></i> Что улучшаем и почему</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><strong class="text-white">Убираем зелёный градиент и узкий layout</strong> — мебель продаётся картинкой интерьера; старый UI выглядит дешевле товара.</li>
+          <li><strong class="text-white">Выкидываем Google+, Skype и мёртвые соцкнопки</strong> — сигнал «сайт не трогали годами».</li>
+          <li><strong class="text-white">Full-bleed герой + коллекции блоками</strong> — сразу атмосфера и CTA «Смотреть коллекции».</li>
+          <li><strong class="text-white">Editorial-типографика</strong> — иерархия бренда мебели, не прайс-лист 2009 года.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 05 Znak -->
+    <article id="znak" class="mb-16 scroll-mt-8">
+      <div class="flex flex-wrap items-baseline gap-3 mb-4">
+        <span class="font-mono text-lime-400 text-sm">05 · автосервис</span>
+        <h2 class="font-display text-2xl md:text-3xl font-bold">Знак качества</h2>
+        <span class="text-sm text-zinc-500">СТО · диагностика · Киров</span>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-4 mb-6">
+        <div class="rounded-2xl border border-zinc-800 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-rose-400">ДО</span>
+            <a href="https://znak-kirov.ru/" target="_blank" rel="noopener" class="hover:text-zinc-300 underline">оригинал</a>
+          </div>
+          <iframe title="До Знак качества" src="kirov-redesigns/before/05-znak.html" class="w-full h-72 bg-white" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/before/05-znak.html" class="text-zinc-400 hover:text-white">Открыть архив облика →</a></div>
+        </div>
+        <div class="rounded-2xl border border-lime-500/30 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-lime-400">ПОСЛЕ</span>
+            <a href="kirov-redesigns/05-znak/index.html" class="hover:text-zinc-300 underline">редизайн</a>
+          </div>
+          <iframe title="После Знак качества" src="kirov-redesigns/05-znak/index.html" class="w-full h-72 bg-zinc-950" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/05-znak/index.html" class="text-lime-400 hover:text-lime-300">Открыть редизайн →</a></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 md:p-6">
+        <h3 class="font-semibold text-lime-400 mb-3 flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4"></i> Что улучшаем и почему</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><strong class="text-white">Brand-first герой вместо слайдера и сине-красной шапки</strong> — «Знак качества» читается сразу, а не тонет в служебных полосах.</li>
+          <li><strong class="text-white">Четыре направления списком вместо колонок WP</strong> — диагностика / инжектор / электрика / шины без визуального шума.</li>
+          <li><strong class="text-white">Убираем «простыню» марок</strong> — список из 40 брендов не помогает выбрать сервис; важнее гарантия и запись.</li>
+          <li><strong class="text-white">Один CTA + телефон + email</strong> — путь «позвонить / записаться» короче формы ради формы.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 06 MegaSport -->
+    <article id="megasport" class="mb-16 scroll-mt-8">
+      <div class="flex flex-wrap items-baseline gap-3 mb-4">
+        <span class="font-mono text-lime-400 text-sm">06 · ритейл</span>
+        <h2 class="font-display text-2xl md:text-3xl font-bold">МегаСпорт</h2>
+        <span class="text-sm text-zinc-500">Спортивные товары · Киров</span>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-4 mb-6">
+        <div class="rounded-2xl border border-zinc-800 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-rose-400">ДО</span>
+            <a href="https://mega-sport.pro/" target="_blank" rel="noopener" class="hover:text-zinc-300 underline">оригинал</a>
+          </div>
+          <iframe title="До МегаСпорт" src="kirov-redesigns/before/06-megasport.html" class="w-full h-72 bg-white" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="kirov-redesigns/before/06-megasport.html" class="text-zinc-400 hover:text-white">Открыть архив облика →</a></div>
+        </div>
+        <div class="rounded-2xl border border-lime-500/30 overflow-hidden bg-zinc-900">
+          <div class="flex items-center justify-between px-4 py-2 border-b border-zinc-800 text-xs text-zinc-500">
+            <span class="font-semibold text-lime-400">ПОСЛЕ</span>
+            <a href="templates/mega-sport/index.html" class="hover:text-zinc-300 underline">редизайн</a>
+          </div>
+          <iframe title="После МегаСпорт" src="templates/mega-sport/index.html" class="w-full h-72 bg-slate-900" loading="lazy"></iframe>
+          <div class="px-4 py-3 text-xs border-t border-zinc-800"><a href="templates/mega-sport/index.html" class="text-lime-400 hover:text-lime-300">Открыть редизайн →</a></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 md:p-6">
+        <h3 class="font-semibold text-lime-400 mb-3 flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4"></i> Что улучшаем и почему</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><strong class="text-white">Снимаем «слойку» жёлтая шапка + сине-красный бар + слайдер</strong> — бренд теряется среди служебных полос и cookie.</li>
+          <li><strong class="text-white">Brand-first герой: МЕГАспорт как главный сигнал</strong> — акция −30% больше не перекрикивает сеть магазинов.</li>
+          <li><strong class="text-white">Каталог 4 направления вместо бесконечных баннеров</strong> — быстрее путь к обуви / одежде / инвентарю.</li>
+          <li><strong class="text-white">Магазины и бонусы — отдельные блоки</strong> — помогают выбрать «приехать» или «накопить баллы» без шума.</li>
+          <li><strong class="text-white">Один главный CTA + телефон</strong> — конверсия важнее панели «меню / корзина / замок» mid-2010s.</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="rounded-2xl border border-zinc-800 bg-zinc-900/40 overflow-hidden mb-12">
+      <div class="px-5 py-4 border-b border-zinc-800">
+        <h2 class="font-display text-xl font-bold">Сводка улучшений</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+          <thead class="text-xs uppercase tracking-wider text-zinc-500 border-b border-zinc-800">
+            <tr>
+              <th class="px-5 py-3 font-medium">Кейс</th>
+              <th class="px-5 py-3 font-medium">Главная боль «ДО»</th>
+              <th class="px-5 py-3 font-medium">Ключевой выигрыш «ПОСЛЕ»</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800 text-zinc-300">
+            <tr><td class="px-5 py-3 font-semibold text-white">ТурМастер</td><td class="px-5 py-3">Web 1.0 / narod.ru</td><td class="px-5 py-3">Brand-first + 4 сценария отдыха</td></tr>
+            <tr><td class="px-5 py-3 font-semibold text-white">Селенадент</td><td class="px-5 py-3">Wix + © 2011</td><td class="px-5 py-3">Спокойный медбренд + запись</td></tr>
+            <tr><td class="px-5 py-3 font-semibold text-white">ЮрПРОФ</td><td class="px-5 py-3">Перегруженный хедер mid-2010s</td><td class="px-5 py-3">Ясный оффер в стрессовой ситуации</td></tr>
+            <tr><td class="px-5 py-3 font-semibold text-white">Стайлинг</td><td class="px-5 py-3">Градиенты + мёртвые соцсети</td><td class="px-5 py-3">Мебель в кадре, editorial-лендинг</td></tr>
+            <tr><td class="px-5 py-3 font-semibold text-white">Знак качества</td><td class="px-5 py-3">Слайдер + стена марок</td><td class="px-5 py-3">Brand-first бокс + запись в один клик</td></tr>
+            <tr><td class="px-5 py-3 font-semibold text-white">МегаСпорт</td><td class="px-5 py-3">Баннерный хаос e-com</td><td class="px-5 py-3">Бренд + каталог + магазины Кирова</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="pt-6 border-t border-zinc-800 text-sm text-zinc-500 flex flex-wrap justify-between gap-3">
+      <span>Концепты портфолио · Киров</span>
+      <span class="flex gap-4">
+        <a href="index.html" class="text-lime-400 hover:underline">Шаблоны</a>
+        <a href="kirov-redesigns/BRIEFS.md" class="text-lime-400 hover:underline">Брифы</a>
+      </span>
+    </footer>
+  </main>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
+
