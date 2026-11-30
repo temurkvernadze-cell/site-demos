@@ -26,20 +26,16 @@ git push -u origin main
 
 Файл `.nojekyll` уже есть — GitHub не будет ломать пути через Jekyll.
 
-## Ссылки для КП
+## Ссылки для КП (клиенту)
 
-Подставьте свой `BASE = https://<username>.github.io/<repo>`:
+**Отправляйте только это:**
 
-| Демо | URL |
+| Назначение | URL |
 |------|-----|
-| Витрина шаблонов | `{BASE}/` |
-| До / После | `{BASE}/compare/` |
-| Template 1 · корпоративный | `{BASE}/templates/template-1/` |
-| Template 2 · технологичный | `{BASE}/templates/template-2/` |
-| Template 3 · сервис | `{BASE}/templates/template-3/` |
-| Template 4 · индустриальный | `{BASE}/templates/template-4/` |
-| Template 5 · конверсионный | `{BASE}/templates/template-5/` |
-| МегаСпорт | `{BASE}/templates/mega-sport/` |
-| Витрина кейсов Кирова | `{BASE}/kirov-redesigns/` |
+| **Клиентский вход** | `https://temurkvernadze-cell.github.io/site-demos/demo/` |
+| До / После рядом | `…/compare/` |
+| Конкретный кейс «Стало» | `…/kirov-redesigns/01-turmaster/` и т.д. |
+
+Корень сайта сразу ведёт на `/demo/`. Шаблоны — служебный раздел: `/templates/` (в письмо как основную ссылку не ставить).
 
 КП: [`commercial-proposal-temur.md`](commercial-proposal-temur.md)

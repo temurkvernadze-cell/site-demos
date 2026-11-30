@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Шаблоны лендингов — служебный раздел</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Syne"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased min-h-screen">
+  <main class="relative max-w-5xl mx-auto px-5 py-12 md:py-16">
+    <div class="mb-8 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-sm text-amber-100">
+      <strong class="text-amber-300">Служебный раздел.</strong>
+      Клиентам для письма отправляйте
+      <a href="../demo/" class="underline text-lime-400 hover:text-lime-300">/demo/</a>
+      или
+      <a href="../compare/" class="underline text-lime-400 hover:text-lime-300">/compare/</a>
+      — там только «Было / Стало», без этой витрины шаблонов.
+    </div>
+
+    <header class="mb-12 max-w-2xl">
+      <p class="text-xs font-semibold tracking-[0.2em] uppercase text-cyan-400 mb-3">Templates / Landing</p>
+      <h1 class="font-display text-4xl md:text-5xl font-bold tracking-tight mb-4">Пять современных шаблонов сайтов-лендингов</h1>
+      <p class="text-zinc-400 text-lg leading-relaxed">
+        Кардинально разные характеры сетки и визуала. Для портфолио и выбора стиля — не путать с персональными редизайнами компаний.
+      </p>
+    </header>
+
+    <div class="grid gap-4">
+      <a href="template-1/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-cyan-500/40 hover:bg-zinc-900 transition">
+        <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center shrink-0">
+          <i data-lucide="type" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="text-xs font-mono text-zinc-500">01</span>
+            <h2 class="font-display text-xl font-bold group-hover:text-cyan-300 transition">Swiss Minimal</h2>
+          </div>
+          <p class="text-sm text-zinc-400">Corporate / B2B / Консалтинг — калькулятор стоимости</p>
+        </div>
+        <span class="text-sm font-semibold text-cyan-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+
+      <a href="template-2/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-violet-500/40 hover:bg-zinc-900 transition">
+        <div class="w-12 h-12 rounded-xl bg-violet-500/15 text-violet-400 flex items-center justify-center shrink-0">
+          <i data-lucide="layout-grid" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="text-xs font-mono text-zinc-500">02</span>
+            <h2 class="font-display text-xl font-bold group-hover:text-violet-300 transition">Bento Tech</h2>
+          </div>
+          <p class="text-sm text-zinc-400">Производство / IT — dark mode, Bento Grid</p>
+        </div>
+        <span class="text-sm font-semibold text-violet-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+
+      <a href="template-3/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-emerald-500/40 hover:bg-zinc-900 transition">
+        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+          <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="text-xs font-mono text-zinc-500">03</span>
+            <h2 class="font-display text-xl font-bold group-hover:text-emerald-300 transition">Trust & Care</h2>
+          </div>
+          <p class="text-sm text-zinc-400">Медицина / юристы — запись в 2 шага</p>
+        </div>
+        <span class="text-sm font-semibold text-emerald-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+
+      <a href="template-4/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-amber-500/40 hover:bg-zinc-900 transition">
+        <div class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+          <i data-lucide="hard-hat" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="text-xs font-mono text-zinc-500">04</span>
+            <h2 class="font-display text-xl font-bold group-hover:text-amber-300 transition">Industrial Brutal</h2>
+          </div>
+          <p class="text-sm text-zinc-400">Строительство — каталог с фильтром</p>
+        </div>
+        <span class="text-sm font-semibold text-amber-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+
+      <a href="template-5/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-indigo-500/40 hover:bg-zinc-900 transition">
+        <div class="w-12 h-12 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center shrink-0">
+          <i data-lucide="rocket" class="w-5 h-5"></i>
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="text-xs font-mono text-zinc-500">05</span>
+            <h2 class="font-display text-xl font-bold group-hover:text-indigo-300 transition">Product Convert</h2>
+          </div>
+          <p class="text-sm text-zinc-400">SaaS / франшизы — FAQ и форма демо</p>
+        </div>
+        <span class="text-sm font-semibold text-indigo-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+    </div>
+
+    <footer class="mt-14 pt-6 border-t border-zinc-800 text-sm text-zinc-500 flex flex-wrap justify-between gap-3">
+      <a href="../demo/" class="text-lime-400 hover:underline">← Клиентское демо Было / Стало</a>
+      <span>Не отправляйте эту страницу как единственную ссылку в КП</span>
+    </footer>
+  </main>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

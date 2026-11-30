@@ -31,15 +31,12 @@
 • калькулятор / фильтр каталога / запись в 2 шага — по стилю;
 • короткая форма заявки с проверкой телефона.
 
-**Живые демо:**  
-• [Ссылка на демо 1 — Строгий корпоративный стиль] — B2B, калькулятор, доверие  
-• [Ссылка на демо 2 — Современный технологичный] — тёмный интерфейс, блок возможностей  
-• [Ссылка на демо 3 — Сервис и доверие] — тарифы, запись клиента в два шага  
-• [Ссылка на демо 4 — Индустриальный / каталог] — каталог с фильтром по категориям  
-• [Ссылка на демо 5 — Продуктовый конверсионный] — сегменты, FAQ, форма демо  
-• [Ссылка на сравнение До/После по кейсам] — старый облик рядом с новым  
+**Живые демо (откройте только эти ссылки — там «Было / Стало», без лишних шаблонов):**  
+• https://temurkvernadze-cell.github.io/site-demos/demo/ — витрина всех кейсов  
+• https://temurkvernadze-cell.github.io/site-demos/compare/ — сравнение До и После рядом  
+• [Ссылка на ваш кейс «Стало»] — персональный концепт под ваш сайт  
 
-Откройте ссылки, сравните с вашим сайтом и напишите, какой вариант ближе — подстрою под бренд и домен.
+Откройте ссылки, сравните с текущим сайтом и напишите, какой вариант ближе — подстрою под бренд и домен.
 
 С уважением,  
 **Квернадзе Темур Валерьевич**  
@@ -53,18 +50,17 @@ WhatsApp / Телефон: `[Ваш номер телефона]`
 
 ### Подсказки по подстановке ссылок (из этого проекта)
 
-**Базовый адрес (GitHub Pages):** `https://temurkvernadze-cell.github.io/site-demos`
+**Базовый адрес:** `https://temurkvernadze-cell.github.io/site-demos`
 
-| Плейсхолдер в письме | Готовая ссылка |
+### Что слать клиенту (только это)
+
+| Назначение | Ссылка |
 |---|---|
-| Демо 1 — Строгий корпоративный | https://temurkvernadze-cell.github.io/site-demos/templates/template-1/ |
-| Демо 2 — Современный технологичный | https://temurkvernadze-cell.github.io/site-demos/templates/template-2/ |
-| Демо 3 — Сервис и доверие | https://temurkvernadze-cell.github.io/site-demos/templates/template-3/ |
-| Демо 4 — Индустриальный / каталог | https://temurkvernadze-cell.github.io/site-demos/templates/template-4/ |
-| Демо 5 — Продуктовый конверсионный | https://temurkvernadze-cell.github.io/site-demos/templates/template-5/ |
-| Сравнение До/После | https://temurkvernadze-cell.github.io/site-demos/compare/ |
-| Витрина редизайнов Кирова | https://temurkvernadze-cell.github.io/site-demos/kirov-redesigns/ |
-| Редизайн ритейла (пример) | https://temurkvernadze-cell.github.io/site-demos/templates/mega-sport/ |
+| **Главная для письма** | https://temurkvernadze-cell.github.io/site-demos/demo/ |
+| Сравнение До / После | https://temurkvernadze-cell.github.io/site-demos/compare/ |
+| Пример персонального кейса | https://temurkvernadze-cell.github.io/site-demos/kirov-redesigns/01-turmaster/ |
+
+**Не отправляйте** корень репозитория ради шаблонов и не давайте `/templates/` как основную ссылку — клиент запутается. Шаблоны — служебный раздел: https://temurkvernadze-cell.github.io/site-demos/templates/
 
 ---
 

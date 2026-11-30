@@ -3,138 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>5 шаблонов лендингов — превью</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
-            display: ['"Syne"', 'sans-serif'],
-          },
-        },
-      },
-    };
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/lucide@0.460.0"></script>
+  <title>Site demos — вход</title>
+  <meta http-equiv="refresh" content="0; url=demo/" />
+  <link rel="canonical" href="demo/" />
+  <script>location.replace('demo/');</script>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0c0e0d; color: #eef2ea; padding: 2rem; }
+    a { color: #c8f07a; }
+  </style>
 </head>
-<body class="bg-zinc-950 text-zinc-100 font-sans antialiased min-h-screen">
-  <div class="absolute inset-0 pointer-events-none overflow-hidden">
-    <div class="absolute -top-32 -left-20 w-[28rem] h-[28rem] rounded-full bg-cyan-500/10 blur-3xl"></div>
-    <div class="absolute top-40 right-0 w-[22rem] h-[22rem] rounded-full bg-violet-500/10 blur-3xl"></div>
-  </div>
-
-  <main class="relative max-w-5xl mx-auto px-5 py-12 md:py-16">
-    <header class="mb-12 max-w-2xl">
-      <p class="text-xs font-semibold tracking-[0.2em] uppercase text-cyan-400 mb-3">Templates / Landing</p>
-      <h1 class="font-display text-4xl md:text-5xl font-bold tracking-tight mb-4">Пять современных шаблонов сайтов-лендингов</h1>
-      <p class="text-zinc-400 text-lg leading-relaxed">
-        Кардинально разные характеры сетки и визуала: от швейцарского минимализма до индустриального брутализма.
-        HTML5 + Tailwind CDN + нативный JS. Откройте любой шаблон в один клик.
-      </p>
-      <p class="mt-5">
-        <a href="compare.html" class="inline-flex items-center gap-2 text-sm font-semibold text-lime-400 hover:text-lime-300">
-          До / После: 6 кейсов Кирова + МегаСпорт <i data-lucide="arrow-right" class="w-4 h-4"></i>
-        </a>
-      </p>
-    </header>
-
-    <div class="grid gap-4">
-      <a href="templates/template-1/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-cyan-500/40 hover:bg-zinc-900 transition">
-        <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center shrink-0">
-          <i data-lucide="type" class="w-5 h-5"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-mono text-zinc-500">01</span>
-            <h2 class="font-display text-xl font-bold group-hover:text-cyan-300 transition">Swiss Minimal</h2>
-          </div>
-          <p class="text-sm text-zinc-400">Corporate / B2B / Консалтинг — воздух, типографика, калькулятор стоимости</p>
-        </div>
-        <span class="text-sm font-semibold text-cyan-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
-      </a>
-
-      <a href="templates/template-2/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-violet-500/40 hover:bg-zinc-900 transition">
-        <div class="w-12 h-12 rounded-xl bg-violet-500/15 text-violet-400 flex items-center justify-center shrink-0">
-          <i data-lucide="layout-grid" class="w-5 h-5"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-mono text-zinc-500">02</span>
-            <h2 class="font-display text-xl font-bold group-hover:text-violet-300 transition">Bento Tech</h2>
-          </div>
-          <p class="text-sm text-zinc-400">Производство / IT / Инжиниринг — dark mode, glassmorphism, Bento Grid</p>
-        </div>
-        <span class="text-sm font-semibold text-violet-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
-      </a>
-
-      <a href="templates/template-3/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-emerald-500/40 hover:bg-zinc-900 transition">
-        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
-          <i data-lucide="heart-handshake" class="w-5 h-5"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-mono text-zinc-500">03</span>
-            <h2 class="font-display text-xl font-bold group-hover:text-emerald-300 transition">Trust & Care</h2>
-          </div>
-          <p class="text-sm text-zinc-400">Медицина / Образование / Юристы — «было/стало», тарифы, запись в 2 шага</p>
-        </div>
-        <span class="text-sm font-semibold text-emerald-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
-      </a>
-
-      <a href="templates/template-4/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-amber-500/40 hover:bg-zinc-900 transition">
-        <div class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
-          <i data-lucide="hard-hat" class="w-5 h-5"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-mono text-zinc-500">04</span>
-            <h2 class="font-display text-xl font-bold group-hover:text-amber-300 transition">Industrial Brutal</h2>
-          </div>
-          <p class="text-sm text-zinc-400">Строительство / Логистика / Промышленность — каталог техники с фильтром</p>
-        </div>
-        <span class="text-sm font-semibold text-amber-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
-      </a>
-
-      <a href="templates/template-5/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-indigo-500/40 hover:bg-zinc-900 transition">
-        <div class="w-12 h-12 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center shrink-0">
-          <i data-lucide="rocket" class="w-5 h-5"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-mono text-zinc-500">05</span>
-            <h2 class="font-display text-xl font-bold group-hover:text-indigo-300 transition">Product Convert</h2>
-          </div>
-          <p class="text-sm text-zinc-400">SaaS / Франшизы / B2B-услуги — timeline, табы сегментов, FAQ-аккордеон</p>
-        </div>
-        <span class="text-sm font-semibold text-indigo-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
-      </a>
-
-      <a href="templates/mega-sport/index.html" class="group flex flex-col md:flex-row md:items-center gap-4 p-5 md:p-6 rounded-2xl border border-zinc-800 bg-zinc-900/60 hover:border-red-500/40 hover:bg-zinc-900 transition">
-        <div class="w-12 h-12 rounded-xl bg-red-500/15 text-red-400 flex items-center justify-center shrink-0">
-          <i data-lucide="dumbbell" class="w-5 h-5"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <div class="flex items-center gap-2 mb-1">
-            <span class="text-xs font-mono text-zinc-500">CASE</span>
-            <h2 class="font-display text-xl font-bold group-hover:text-red-300 transition">МегаСпорт</h2>
-          </div>
-          <p class="text-sm text-zinc-400">Редизайн mega-sport.pro — спортивный ритейл Кирова, бренд-first герой без баннерного хаоса</p>
-        </div>
-        <span class="text-sm font-semibold text-red-400 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
-      </a>
-    </div>
-
-    <footer class="mt-14 pt-6 border-t border-zinc-800 text-sm text-zinc-500 flex flex-wrap justify-between gap-3">
-      <span>HTML5 · Tailwind CDN · Lucide · Unsplash</span>
-      <span>Статика · Mobile-first · без CMS</span>
-    </footer>
-  </main>
-
-  <script>lucide.createIcons();</script>
+<body>
+  <p>Переход в клиентское демо…</p>
+  <p>Если не перешло автоматически: <a href="demo/">открыть «Было / Стало»</a></p>
+  <p style="margin-top:2rem;opacity:.6;font-size:.9rem">Служебно: <a href="templates/">шаблоны</a> · <a href="compare/">сравнение</a></p>
 </body>
 </html>

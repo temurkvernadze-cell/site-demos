@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
@@ -52,9 +52,12 @@
       min-height: 100vh;
       position: relative;
       display: flex; align-items: flex-end;
+      /* CSS-герой без зависимости от внешних фото (Unsplash может не открываться) */
       background:
-        linear-gradient(180deg, rgba(7,24,32,0.2) 0%, rgba(7,24,32,0.78) 68%, var(--night) 100%),
-        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80") center/cover;
+        linear-gradient(180deg, rgba(7,24,32,0.15) 0%, rgba(7,24,32,0.85) 70%, var(--night) 100%),
+        radial-gradient(ellipse 80% 60% at 70% 30%, rgba(61, 154, 173, 0.45), transparent 55%),
+        radial-gradient(ellipse 50% 40% at 20% 80%, rgba(212, 196, 168, 0.2), transparent 50%),
+        linear-gradient(160deg, #0a3040 0%, #123a48 40%, #071820 100%);
     }
     .hero-inner {
       width: 100%;
@@ -176,7 +179,7 @@
   </style>
 </head>
 <body>
-  <div class="demo-bar">Концепт редизайна для портфолио · <a href="../index.html">К витрине кейсов</a> · оригинал: turmaster-kirov.narod.ru</div>
+  <div class="demo-bar">Концепт редизайна для портфолио · <a href="../../demo/">К демо Было / Стало</a> · оригинал: turmaster-kirov.narod.ru</div>
 
   <header class="nav">
     <div class="brand">ТурМастер</div>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Демо «Было / Стало» — для просмотра клиентом</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0e0d;
+      --panel: #151916;
+      --ink: #eef2ea;
+      --muted: #95a094;
+      --lime: #c8f07a;
+      --rose: #f07178;
+      --line: rgba(238, 242, 234, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "DM Sans", sans-serif;
+      background:
+        radial-gradient(ellipse 70% 45% at 0% 0%, rgba(200, 240, 122, 0.1), transparent 55%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+
+    .alert {
+      background: rgba(200, 240, 122, 0.1);
+      border: 1px solid rgba(200, 240, 122, 0.35);
+      padding: 0.9rem 1.1rem;
+      font-size: 0.92rem;
+      margin-bottom: 2rem;
+      color: #d7e8b8;
+    }
+    .alert strong { color: var(--lime); }
+
+    .eyebrow {
+      font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--lime); font-weight: 700; margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.8rem);
+      letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 0.75rem;
+    }
+    .lead { color: var(--muted); max-width: 42rem; margin-bottom: 2rem; }
+
+    .case {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 0.85rem;
+    }
+    .case-top {
+      display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.85rem;
+      margin-bottom: 0.45rem;
+    }
+    .num { font-family: "Syne", sans-serif; color: var(--lime); font-size: 0.85rem; }
+    .case h2 { font-family: "Syne", sans-serif; font-size: 1.25rem; letter-spacing: -0.02em; }
+    .sphere { color: var(--muted); font-size: 0.88rem; }
+    .hint { color: #a8b3a6; font-size: 0.88rem; margin: 0.5rem 0 1rem; max-width: 48ch; }
+
+    .btns { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 0.65rem 1rem; font-size: 0.88rem; font-weight: 650;
+      border: 1px solid var(--line);
+    }
+    .btn-before { color: #f5b4b8; border-color: rgba(240, 113, 120, 0.35); }
+    .btn-before:hover { background: rgba(240, 113, 120, 0.1); }
+    .btn-after { background: var(--lime); color: #132010; border-color: transparent; }
+    .btn-after:hover { filter: brightness(1.06); }
+    .btn-compare {
+      border-color: rgba(200, 240, 122, 0.4); color: var(--lime);
+    }
+    .btn-compare:hover { background: rgba(200, 240, 122, 0.08); }
+
+    .compare-card {
+      margin: 2rem 0 1.5rem;
+      padding: 1.35rem;
+      border: 1px solid rgba(200, 240, 122, 0.35);
+      background: linear-gradient(135deg, rgba(200, 240, 122, 0.08), transparent 60%);
+    }
+    .compare-card h2 {
+      font-family: "Syne", sans-serif; font-size: 1.35rem; margin-bottom: 0.4rem;
+    }
+    .compare-card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1rem; }
+
+    .foot {
+      margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line);
+      font-size: 0.82rem; color: var(--muted);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem;
+    }
+    .foot a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+    .foot .quiet { opacity: 0.7; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="alert">
+      <strong>Это страница для просмотра клиентом.</strong>
+      Здесь только сравнения «Было / Стало». Шаблоны лендингов сюда не входят — их в письме можно не открывать.
+    </div>
+
+    <p class="eyebrow">Бесплатное демо · без обязательств</p>
+    <h1>Живые демо редизайна: Было / Стало</h1>
+    <p class="lead">
+      Откройте любой кейс: слева или кнопкой «Было» — как сайт выглядит сейчас (стилизация / оригинал),
+      кнопкой «Стало» — кликабельный концепт обновления. С телефона тоже работает.
+    </p>
+
+    <div class="compare-card">
+      <h2>Рекомендуем начать отсюда</h2>
+      <p>Все 6 кейсов рядом: слева «До», справа «После», плюс коротко что улучшаем и почему.</p>
+      <a class="btn btn-after" href="../compare/">Открыть сравнение До / После →</a>
+    </div>
+
+    <article class="case">
+      <div class="case-top">
+        <span class="num">01</span>
+        <h2>ТурМастер</h2>
+        <span class="sphere">Турагентство</span>
+      </div>
+      <p class="hint">narod.ru → современный brand-first лендинг с 4 сценариями отдыха</p>
+      <div class="btns">
+        <a class="btn btn-before" href="../kirov-redesigns/before/01-turmaster.html">Было</a>
+        <a class="btn btn-after" href="../kirov-redesigns/01-turmaster/">Стало</a>
+        <a class="btn btn-compare" href="../compare/#turmaster">В сравнении</a>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-top">
+        <span class="num">02</span>
+        <h2>Селенадент</h2>
+        <span class="sphere">Стоматология</span>
+      </div>
+      <p class="hint">Wix ~2011 → спокойный медбренд и запись</p>
+      <div class="btns">
+        <a class="btn btn-before" href="../kirov-redesigns/before/02-selenadent.html">Было</a>
+        <a class="btn btn-after" href="../kirov-redesigns/02-selenadent/">Стало</a>
+        <a class="btn btn-compare" href="../compare/#selenadent">В сравнении</a>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-top">
+        <span class="num">03</span>
+        <h2>ЮрПРОФ</h2>
+        <span class="sphere">Юридические услуги</span>
+      </div>
+      <p class="hint">Перегруженный mid-2010s → ясный оффер в стрессовой ситуации</p>
+      <div class="btns">
+        <a class="btn btn-before" href="../kirov-redesigns/before/03-urprof.html">Было</a>
+        <a class="btn btn-after" href="../kirov-redesigns/03-urprof/">Стало</a>
+        <a class="btn btn-compare" href="../compare/#urprof">В сравнении</a>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-top">
+        <span class="num">04</span>
+        <h2>Стайлинг</h2>
+        <span class="sphere">Мебель</span>
+      </div>
+      <p class="hint">Градиенты 2000-х → editorial с атмосферой интерьера</p>
+      <div class="btns">
+        <a class="btn btn-before" href="../kirov-redesigns/before/04-styling.html">Было</a>
+        <a class="btn btn-after" href="../kirov-redesigns/04-styling/">Стало</a>
+        <a class="btn btn-compare" href="../compare/#styling">В сравнении</a>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-top">
+        <span class="num">05</span>
+        <h2>Знак качества</h2>
+        <span class="sphere">Автосервис</span>
+      </div>
+      <p class="hint">WP-слайдер и стена марок → запись в бокс и 4 направления</p>
+      <div class="btns">
+        <a class="btn btn-before" href="../kirov-redesigns/before/05-znak.html">Было</a>
+        <a class="btn btn-after" href="../kirov-redesigns/05-znak/">Стало</a>
+        <a class="btn btn-compare" href="../compare/#znak">В сравнении</a>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-top">
+        <span class="num">06</span>
+        <h2>МегаСпорт</h2>
+        <span class="sphere">Спортивный ритейл</span>
+      </div>
+      <p class="hint">Баннерный хаос → бренд-first каталог магазинов Кирова</p>
+      <div class="btns">
+        <a class="btn btn-before" href="../kirov-redesigns/before/06-megasport.html">Было</a>
+        <a class="btn btn-after" href="../templates/mega-sport/">Стало</a>
+        <a class="btn btn-compare" href="../compare/#megasport">В сравнении</a>
+      </div>
+    </article>
+
+    <footer class="foot">
+      <span>Концепты портфолио · не официальные сайты компаний</span>
+      <span class="quiet">Служебно: <a href="../templates/">шаблоны лендингов</a> · <a href="../">корень репозитория</a></span>
+    </footer>
+  </div>
+</body>
+</html>
